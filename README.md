@@ -40,14 +40,6 @@ cd adapters/1.20.1-fabric
 
 런처는 [별도 저장소](https://github.com/HandsomeBisu/Lilac-Client-launcher)에서 관리합니다. 이 저장소에는 런처, 개발용 게임 데이터, 계정 정보, 빌드 캐시 및 생성 JAR를 포함하지 않습니다.
 
-## 개발 기록과 지원 목표
-
-- [현재 모듈 구현 및 검증 기록](docs/MODULE_IMPLEMENTATION_AUDIT.md)
-- [전체 모듈 상태 카탈로그](docs/MODULE_STATUS.json)
-- [개발 일지](docs/DEVELOPMENT_JOURNAL.md)
-- [지원 버전 및 로더](docs/SUPPORT_MATRIX.md)
-- [설계 문서](docs/DEVELOPMENT_PLAN.md)
-
 지원 목표는 총 19개 Minecraft 버전입니다. 현재 1.20.1 Fabric 외의 조합은 계획 상태이며, 모든 버전에 동일한 JAR가 동작한다고 가정하지 않습니다. 별도 인스턴스 설치, 실제 게임 입력 및 외부 모드 조합의 검증 결과는 자동 빌드·초기화 검사와 구분합니다.
 
 폰트의 라이선스 고지는 [Pretendard 라이선스](adapters/1.20.1-fabric/src/client/resources/assets/lilac/font/pretendard-license.txt)에 포함되어 있습니다. 외부 참고 자료의 출처와 남은 구현 차이는 검토 문서에 기록했습니다.
