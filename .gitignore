@@ -1,0 +1,19 @@
+# This repository contains the in-game mod only.
+/launcher/
+**/.gradle/
+**/build/
+**/run/
+**/.idea/
+**/.vscode/
+**/.codex/
+**/.agents/
+**/node_modules/
+.env
+.env.*
+*.log
+*.tmp
+*.hprof
+hs_err_pid*
+replay_pid*
+.DS_Store
+Thumbs.db

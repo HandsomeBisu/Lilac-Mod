@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "lilac",
+  "version": "${version}",
+  "name": "Lilac Client",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.lilac.fabric.LilacClient"
+    ]
+  },
+  "mixins": ["lilac.client.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": ">=0.92.2",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  }
+}
+

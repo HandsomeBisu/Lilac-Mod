@@ -1,0 +1,111 @@
+package dev.lilac.core;
+
+/** Version-independent scalar settings confirmed against reference stable/6c17534e. */
+public enum ModuleValue {
+    TIP_COLOR(HudModule.TOOLTIPS,"durabilityColor",0xAAFFAA),TIP_ENCHANT_COLOR(HudModule.TOOLTIPS,"enchantColor",0xBBAAFF),
+    CROSS_TYPE(HudModule.CROSSHAIR,"type",0,6,0,"","cross","crossWithCorner","circle","square","default","drawn","arrow"),
+    CROSS_TARGET_TYPE(HudModule.CROSSHAIR,"reachableType",0,6,1,"","cross","crossWithCorner","circle","square","default","drawn","arrow"),
+    CROSS_SIZE(HudModule.CROSSHAIR,"size2",0,50,5,""),CROSS_GAP(HudModule.CROSSHAIR,"gap",0,50,3,""),CROSS_THICK(HudModule.CROSSHAIR,"thickness",1,50,1,""),
+    CROSS_COLOR(HudModule.CROSSHAIR,"color",0xFFFFFF),CROSS_ALLY(HudModule.CROSSHAIR,"allyColor",0x00FF00),CROSS_ENEMY(HudModule.CROSSHAIR,"enemyColor",0xFF0000),CROSS_DOT_COLOR(HudModule.CROSSHAIR,"dotColor",0xFFFFFF),
+    CROSS_BORDER(HudModule.CROSSHAIR,"outlineThickness",1,50,1,""),CROSS_BORDER_COLOR(HudModule.CROSSHAIR,"outlineColor",0x000000),
+    CROSS_ALPHA(HudModule.CROSSHAIR,"colorAlpha",0,255,255,"/255"),CROSS_ALLY_ALPHA(HudModule.CROSSHAIR,"allyAlpha",0,255,255,"/255"),CROSS_ENEMY_ALPHA(HudModule.CROSSHAIR,"enemyAlpha",0,255,255,"/255"),
+    CROSS_DOT_ALPHA(HudModule.CROSSHAIR,"dotAlpha",0,255,255,"/255"),CROSS_BORDER_ALPHA(HudModule.CROSSHAIR,"outlineAlpha",0,255,255,"/255"),
+    FOG_DISTANCE(HudModule.CUSTOM_FOG,"fogDistMult",0,400,100,"%"),FOG_START(HudModule.CUSTOM_FOG,"fogMinDistMult1",0,100,80,"%"),FOG_COLOR(HudModule.CUSTOM_FOG,"fogColor",0xFFFFFF),
+    FOG_WATER_DENSITY(HudModule.CUSTOM_FOG,"fogDensityWater",0,100,0,"%"),FOG_LAVA_DENSITY(HudModule.CUSTOM_FOG,"fogDensityLava",0,100,0,"%"),
+    BLOCK_SHAPE(HudModule.BLOCK_OVERLAY,"shapeMode",0,2,2,"","bounds","expand","dynamic"),BLOCK_LINE_MODE(HudModule.BLOCK_OVERLAY,"outlineMode",0,1,0,"","normal","strips"),
+    BLOCK_FILL_COLOR(HudModule.BLOCK_OVERLAY,"fillColor",0xFFFFFF),BLOCK_FILL_ALPHA(HudModule.BLOCK_OVERLAY,"fillOpacity",0,255,125,"/255"),
+    BLOCK_FACE_COLOR(HudModule.BLOCK_OVERLAY,"sideColorOverride",0xC8C8C8),BLOCK_FACE_ALPHA(HudModule.BLOCK_OVERLAY,"sideOpacity",0,255,150,"/255"),
+    BLOCK_LINE_WIDTH(HudModule.BLOCK_OVERLAY,"outlineThickness",5,100,25," ×0.1px"),BLOCK_LINE_COLOR(HudModule.BLOCK_OVERLAY,"outlineColor",0xFFFFFF),
+    BLOCK_LINE_ALPHA(HudModule.BLOCK_OVERLAY,"outlineOpacity",0,255,255,"/255"),
+    HITBOX_KEY(HudModule.HITBOX,"toggleHitboxesKey",-1,348,-1," key"),HITBOX_EYE_COLOR(HudModule.HITBOX,"eyeLevelColor",0xFF0000),
+    HITBOX_PLAYER_COLOR(HudModule.HITBOX,"playerHitboxColor",0xFFFFFF),HITBOX_MONSTER_COLOR(HudModule.HITBOX,"monsterHitboxColor",0xFFFFFF),HITBOX_ANIMAL_COLOR(HudModule.HITBOX,"animalHitboxColor",0xFFFFFF),
+    HITBOX_PROJECTILE_COLOR(HudModule.HITBOX,"projectileHitboxColor",0xFFFFFF),HITBOX_ITEM_COLOR(HudModule.HITBOX,"itemDropHitboxColor",0xFFFFFF),HITBOX_OTHER_COLOR(HudModule.HITBOX,"mainColor",0xFFFFFF),
+    HITBOX_PLAYER_ALPHA(HudModule.HITBOX,"playerAlpha",0,255,255,"/255"),HITBOX_MONSTER_ALPHA(HudModule.HITBOX,"monsterAlpha",0,255,255,"/255"),HITBOX_ANIMAL_ALPHA(HudModule.HITBOX,"animalAlpha",0,255,255,"/255"),
+    HITBOX_PROJECTILE_ALPHA(HudModule.HITBOX,"projectileAlpha",0,255,255,"/255"),HITBOX_ITEM_ALPHA(HudModule.HITBOX,"itemAlpha",0,255,255,"/255"),HITBOX_OTHER_ALPHA(HudModule.HITBOX,"otherAlpha",0,255,255,"/255"),HITBOX_EYE_ALPHA(HudModule.HITBOX,"eyeAlpha",0,255,255,"/255"),
+    MOUSE_SENSITIVITY(HudModule.MOUSE_STROKES,"sensitivity",0,200,100,"%"),MOUSE_WIDTH(HudModule.MOUSE_STROKES,"width",60,120,60," px"),MOUSE_HEIGHT(HudModule.MOUSE_STROKES,"height",30,60,30," px"),
+    AUTO_ELYTRA_VIEW(HudModule.AUTO_PERSPECTIVE,"elytraPerspective",0,2,1,"","firstperson","thirdpersonback","thirdpersonfront"),
+    AUTO_VEHICLE_VIEW(HudModule.AUTO_PERSPECTIVE,"vehiclePerspective",0,2,1,"","firstperson","thirdpersonback","thirdpersonfront"),
+    AUTO_SWIM_VIEW(HudModule.AUTO_PERSPECTIVE,"swimmingPerspective",0,2,1,"","firstperson","thirdpersonback","thirdpersonfront"),
+    SNAP_KEY(HudModule.SNAPLOOK,"keyBind",-1,348,-1," key"),SNAP_SECOND_KEY(HudModule.SNAPLOOK,"secondKeyBind",-1,348,-1," key"),
+    SNAP_VIEW(HudModule.SNAPLOOK,"viewMode",0,1,0,"","third","forward"),SNAP_SECOND_VIEW(HudModule.SNAPLOOK,"secondViewMode",0,1,1,"","third","forward"),
+    FREE_KEY(HudModule.PERSPECTIVE,"keyPerspective",-1,348,75," key"),FREE_VIEW(HudModule.PERSPECTIVE,"startingViewMode",0,1,0,"","third","forward"),
+    TIME_PERCENT(HudModule.TIME_CHANGER,"percentage",0,100,100,"%"),
+    WEATHER_MODE(HudModule.WEATHER_CHANGER,"weatherMode",0,3,0,"","default","clear","rain","thunder"),
+    WEATHER_COLOR(HudModule.WEATHER_CHANGER,"fallingColor",0xFFFFFF),
+    WATCH_START(HudModule.STOPWATCH,"keyStartEnd",-1,348,-1," key"),WATCH_PAUSE(HudModule.STOPWATCH,"keyPause",-1,348,-1," key"),WATCH_RESET(HudModule.STOPWATCH,"keyReset",-1,348,-1," key"),
+    DESPAWN_LIFETIME(HudModule.ITEM_DESPAWN,"itemLifetimeSeconds",1,1800,300," s"),
+    DESPAWN_THRESHOLD(HudModule.ITEM_DESPAWN,"flashLifetimeMaxSeconds",1,300,20," s"),
+    DESPAWN_RATE(HudModule.ITEM_DESPAWN,"flashRateTicks",1,20,10," ticks"),DESPAWN_MIN_RATE(HudModule.ITEM_DESPAWN,"minDynamicFlashTicks",1,20,5," ticks"),
+    FOV_BOW(HudModule.FOV_CHANGER,"bowZoomModifier",-50,50,0,"%"),FOV_FLY(HudModule.FOV_CHANGER,"flyingModifier",-50,50,0,"%"),
+    FOV_SLOW(HudModule.FOV_CHANGER,"slownessModifier",-50,50,0,"%"),FOV_SPRINT(HudModule.FOV_CHANGER,"sprintModifier",-50,50,0,"%"),FOV_SPEED(HudModule.FOV_CHANGER,"swiftnessModifier",-50,50,0,"%"),
+    REACH_DIGITS(HudModule.REACH_DISPLAY,"digits",0,3,1,""),REACH_LABEL(HudModule.REACH_DISPLAY,"labelMode",0,2,1,"","prefix","suffix","none"),
+    COMBO_LABEL(HudModule.COMBO_DISPLAY,"labelMode",0,2,1,"","prefix","suffix","none"),
+    TNT_DECIMALS(HudModule.TNT_TIMER,"decimals",0,4,2,""),TNT_COLOR(HudModule.TNT_TIMER,"timeColor",0xFFFFFF),
+    ITEM_MIN_COUNT(HudModule.ITEM_INFO,"minToShow",1,64,2,""),
+    ITEM_COUNT_COLOR(HudModule.ITEM_INFO,"countColor",0xC0C0C0),
+    ITEM_ENCHANT_COLOR(HudModule.ITEM_INFO,"enchantsColor",0xC0C0C0),
+    ITEM_DAMAGE_COLOR(HudModule.ITEM_INFO,"durabilityColor",0xC0C0C0),
+    ITEM_CONTAINER_COLOR(HudModule.ITEM_INFO,"containerColor",0xC0C0C0),
+    ITEM_TEXT_COLOR(HudModule.ITEM_INFO,"detailTextColor",0xC0C0C0),
+    ITEM_ALERT_COLOR(HudModule.ITEM_INFO,"durabilityAlertColor",0xFF0000),
+    ITEM_ALERT_PERCENT(HudModule.ITEM_INFO,"durabilityPercent",5,100,20,"%"),
+    ITEM_ALERT_VOLUME(HudModule.ITEM_INFO,"durabilityAlertVolume",1,100,80,"%"),
+    ITEM_FADE_DELAY(HudModule.ITEM_INFO,"fadeOutTime",0,200,15," ×0.1s"),
+    SHIELD_HELD_HEIGHT(HudModule.SHIELD_STATUS,"shieldHeight",-100,100,0,"%"),
+    SHIELD_USING_HEIGHT(HudModule.SHIELD_STATUS,"shieldUsingHeight",-100,100,0,"%"),
+    LIGHT_DISTANCE(HudModule.LIGHT_LEVEL,"maxDistanceChunks",1,16,2," chunks"),
+    LIGHT_POLL(HudModule.LIGHT_LEVEL,"pollRateTicks",1,20,2," ticks"),
+    LIGHT_TYPE(HudModule.LIGHT_LEVEL,"lightType",0,2,2,"", "block","sky","both"),
+    LIGHT_COLOR_TYPE(HudModule.LIGHT_LEVEL,"colorType",0,1,0,"", "gradient","static"),
+    LIGHT_DANGER(HudModule.LIGHT_LEVEL,"dangerLightLevel",0,15,7,""),
+    LIGHT_NIGHT(HudModule.LIGHT_LEVEL,"dangerAtNightLevel",0,15,7,""),
+    LIGHT_SPAWNER(HudModule.LIGHT_LEVEL,"spawnerUnsafeLevel",0,15,12,""),
+    LIGHT_SAFE(HudModule.LIGHT_LEVEL,"safestLightLevel",1,15,15,""),
+    LIGHT_DANGER_COLOR(HudModule.LIGHT_LEVEL,"dangerColor",0xFF0000),
+    LIGHT_NIGHT_COLOR(HudModule.LIGHT_LEVEL,"dangerAtNightColor",0xFF7D00),
+    LIGHT_SPAWNER_COLOR(HudModule.LIGHT_LEVEL,"spawnerUnsafeColor",0x3700FF),
+    LIGHT_SAFE_COLOR(HudModule.LIGHT_LEVEL,"safeColor",0x00FF00),
+    LIGHT_TOGGLE_KEY(HudModule.LIGHT_LEVEL,"keybind",-1,348,-1," key"),
+    LIGHT_ITEMS_KEY(HudModule.LIGHT_LEVEL,"holdingScreen",-1,348,-1," key"),
+    INVENTORY_SLOT_COLOR(HudModule.INVENTORY,"inventoryHudSlotBackgroundColor",0x070707),
+    INVENTORY_SLOT_OPACITY(HudModule.INVENTORY,"inventoryHudSlotOpacity",0,100,57,"%"),
+    INVENTORY_BORDER_COLOR(HudModule.INVENTORY,"inventoryHudSlotBorderColor",0x000000),
+    INVENTORY_HIGHLIGHT_COLOR(HudModule.INVENTORY,"itemHighlighterColor",0xFFFF00),
+    INVENTORY_SEARCH_COLOR(HudModule.INVENTORY,"searchHighlightColor",0x7DFFFF),
+    INVENTORY_PICKUP_LIMIT(HudModule.INVENTORY,"itemPickupMaxEntries",1,20,6,""),
+    INVENTORY_PICKUP_DELAY(HudModule.INVENTORY,"itemPickupRemovalDelay",5,120,40," ×0.1s"),
+    PACK_DESCRIPTION_COLOR(HudModule.PACK_DISPLAY,"descriptionColor",0x808080),
+    SYSTEM_WINDOW(HudModule.SYSTEM_RESOURCES,"updateTime",1,100,5," frames"),
+    SYSTEM_KEYS_COLOR(HudModule.SYSTEM_RESOURCES,"keysColor",0x55FFFF),
+    COORD_DECIMALS(HudModule.COORDINATES,"decimalPlaces",0,6,2,""),
+    COORD_COPY_KEY(HudModule.COORDINATES,"copyCoordinates",-1,348,-1," key"),
+    TIME_ORIENTATION(HudModule.TIME,"orientation",0,1,0,"","vertical","horizontal"),
+    TIME_DATE_FORMAT(HudModule.TIME,"dateFormat",0,2,0,"","none","long","short"),
+    TIME_WORLD_FORMAT(HudModule.TIME,"worldFormat",0,2,2,"","day","daytime","both"),
+    DIRECTION_WIDTH(HudModule.DIRECTION,"width",50,300,200," px"),
+    DIRECTION_DEGREES(HudModule.DIRECTION,"visibleDegrees",45,360,200,"°"),
+    DIRECTION_MARKER(HudModule.DIRECTION,"markerSize",1,9,3," px"),
+    DIRECTION_MARKER_COLOR(HudModule.DIRECTION,"markerColor",0xFFFFFF),
+    PING_RATE(HudModule.PING,"badPingColorChangeRate",10,40,25,""),
+    COUNTER_ALIGN(HudModule.ITEM_COUNTER,"textAlignment1",0,4,4,"","bottom","left","right","top","embed"),
+    ARMOR_LIST(HudModule.ARMOR_STATUS,"listMode",0,1,0,"","vertical","horizontal"),
+    POTION_BLINK_SECONDS(HudModule.POTION_EFFECTS,"durationBlinkSeconds",0,60,10," s"),
+    POTION_DURATION_COLOR(HudModule.POTION_EFFECTS,"durationColor",0xFFFFFF),
+    POTION_LOSS_VOLUME(HudModule.POTION_EFFECTS,"effectLossSoundVolume",0,100,50,"%"),
+    BLOCK_RANGE(HudModule.BLOCK_INDICATOR,"indicatorRange",1,64,12," blocks");
+
+    public final HudModule module;
+    public final String id, unit;
+    public final int min,max,defaultValue;
+    public final boolean color;
+    public final String[] choices;
+    ModuleValue(HudModule module,String id,int rgb) {
+        this.module=module;this.id=id;min=0;max=0xFFFFFF;defaultValue=rgb;unit="";color=true;choices=new String[0];
+    }
+    ModuleValue(HudModule module,String id,int min,int max,int initial,String unit,String... choices) {
+        this.module=module;this.id=id;this.min=min;this.max=max;defaultValue=initial;this.unit=unit;color=false;this.choices=choices;
+    }
+    public String key() { return "lilac.value."+name().toLowerCase(java.util.Locale.ROOT); }
+    public boolean keybind() { return unit.equals(" key"); }
+}
+

@@ -1,0 +1,166 @@
+package dev.lilac.core;
+
+public enum HudOption {
+    SCORE_NUMBERS(HudModule.SCOREBOARD,"numbers",false),SCORE_FORMAT(HudModule.SCOREBOARD,"serverFormatting",true),
+    TIP_DAMAGE(HudModule.TOOLTIPS,"durability",true),TIP_ENCHANT(HudModule.TOOLTIPS,"enchantColors",true),TIP_ID(HudModule.TOOLTIPS,"itemId",false),TIP_COUNT(HudModule.TOOLTIPS,"count",false),TIP_SCROLL(HudModule.TOOLTIPS,"scroll",true),
+    CROSS_FIXED_SCALE(HudModule.CROSSHAIR,"ignoreGuiScale",true),CROSS_INVERT(HudModule.CROSSHAIR,"invertColor",true),CROSS_TEAM_COLOR(HudModule.CROSSHAIR,"colorAllyEnemy",false),
+    CROSS_TARGET_SHAPE(HudModule.CROSSHAIR,"differentReachable",true),CROSS_DOT(HudModule.CROSSHAIR,"dot",false),CROSS_OUTLINE(HudModule.CROSSHAIR,"outline",true),
+    CROSS_RESTRICTED(HudModule.CROSSHAIR,"disableWhenRestricted",true),CROSS_HIDE_THIRD(HudModule.CROSSHAIR,"removeCrosshairInPerspective1",true),
+    CROSS_BOW_STATIC(HudModule.CROSSHAIR,"disableBowZoom",false),CROSS_NO_TARGET(HudModule.CROSSHAIR,"disableWhenWithoutTarget",false),
+    CROSS_KEEP_TOOL(HudModule.CROSSHAIR,"overrideDisableWithTool",false),CROSS_TOOL_DOT(HudModule.CROSSHAIR,"disableDotWhenUnsuitableTool",false),CROSS_CRIT_DOT(HudModule.CROSSHAIR,"disableDotWhenNoCritMob",false),
+    FOG_NONE(HudModule.CUSTOM_FOG,"noFog",false),FOG_BLOCK_EFFECTS(HudModule.CUSTOM_FOG,"blockBlindnessAndDarkness",false),FOG_START_OVERRIDE(HudModule.CUSTOM_FOG,"fogMinDistOverride1",false),
+    FOG_COLOR_OVERRIDE(HudModule.CUSTOM_FOG,"overrideFogColor",false),FOG_WATER(HudModule.CUSTOM_FOG,"water",true),FOG_LAVA(HudModule.CUSTOM_FOG,"lava",false),
+    BLOCK_FILL(HudModule.BLOCK_OVERLAY,"fill",true),BLOCK_THROUGH(HudModule.BLOCK_OVERLAY,"seeThrough",false),BLOCK_SIDE(HudModule.BLOCK_OVERLAY,"showSide",false),BLOCK_SIDE_COLOR(HudModule.BLOCK_OVERLAY,"sideOverride",false),
+    BLOCK_OUTLINE(HudModule.BLOCK_OVERLAY,"showOutline",true),BLOCK_RESTRICTED(HudModule.BLOCK_OVERLAY,"disableWhenRestricted",true),BLOCK_OUTLINE_ALWAYS(HudModule.BLOCK_OVERLAY,"outlineShowAlways",true),
+    HITBOX_EYES(HudModule.HITBOX,"showEyeLevel",true),HITBOX_PLAYERS(HudModule.HITBOX,"playerHitboxes",true),HITBOX_MONSTERS(HudModule.HITBOX,"monsterHitboxes",true),HITBOX_ANIMALS(HudModule.HITBOX,"animalHitboxes",true),
+    HITBOX_PROJECTILES(HudModule.HITBOX,"projectileHitboxes",true),HITBOX_ITEMS(HudModule.HITBOX,"itemDropHitboxes",true),HITBOX_OTHER(HudModule.HITBOX,"otherHitboxes",true),
+    AUTO_ELYTRA(HudModule.AUTO_PERSPECTIVE,"elytra",true),AUTO_VEHICLE(HudModule.AUTO_PERSPECTIVE,"vehicle",true),AUTO_SWIMMING(HudModule.AUTO_PERSPECTIVE,"swimming",true),
+    SNAP_HOLD(HudModule.SNAPLOOK,"holdKey",true),
+    FREE_INVERT_PITCH(HudModule.PERSPECTIVE,"invertPitch",false),FREE_INVERT_YAW(HudModule.PERSPECTIVE,"invertYaw",false),
+    FREE_HOLD(HudModule.PERSPECTIVE,"returnOnRelease",true),FREE_RETAIN(HudModule.PERSPECTIVE,"retainOrientation",false),
+    TIME_REAL(HudModule.TIME_CHANGER,"useRealWorldTime",false),STOPWATCH_MILLI(HudModule.STOPWATCH,"showMilli",false),
+    DESPAWN_DYNAMIC(HudModule.ITEM_DESPAWN,"dynamicFlashRate",true),
+    TPS_DYNAMIC(HudModule.TPS,"dynamicColor",false),TPS_REVERSED(HudModule.TPS,"reversed",false),
+    REACH_NO_HIT(HudModule.REACH_DISPLAY,"renderNoHit",false),COMBO_EMPTY(HudModule.COMBO_DISPLAY,"renderNoCombo",false),
+    TNT_STATIC(HudModule.TNT_TIMER,"staticColor",false),TNT_SHADOW(HudModule.TNT_TIMER,"textShadow",false),
+    SERVER_PLAYTIME(HudModule.SERVER_ADDRESS, "showPlayTime", false),
+    HOURS(HudModule.PLAYTIME, "showHours", true),
+    SECONDS(HudModule.PLAYTIME, "showSeconds", true),
+    SUFFIX(HudModule.PLAYTIME, "showTimeSuffix", false),
+    ITEM_COUNT(HudModule.ITEM_INFO, "count", true),
+    ENCHANTS(HudModule.ITEM_INFO, "enchants", true),
+    ITEM_DURABILITY(HudModule.ITEM_INFO, "durability", false),
+    ITEM_PREFIXLESS(HudModule.ITEM_INFO,"removePrefix",false),
+    ITEM_CONTAINER(HudModule.ITEM_INFO,"container",true),
+    ITEM_TEXT(HudModule.ITEM_INFO,"text",false),
+    ITEM_ALERT(HudModule.ITEM_INFO,"durabilityAlert",false),
+    ITEM_ALERT_SOUND(HudModule.ITEM_INFO,"durabilityAlertSound",false),
+    ITEM_FADE(HudModule.ITEM_INFO,"fadeOut",true),
+    ITEM_SHADOW(HudModule.ITEM_INFO,"textShadow",true),
+    ITEM_OFFHAND(HudModule.ITEM_INFO, "showOffhandItem", false),
+    EFFECT_DURATION(HudModule.POTION_EFFECTS, "showDuration", true),
+    EFFECT_LEVEL(HudModule.POTION_EFFECTS, "showAmplifier", true),
+    SHORT_DURATION(HudModule.POTION_EFFECTS, "durationShorthand", false),
+    ARMOR_NAME(HudModule.ARMOR_STATUS, "enableItemName", false),
+    ARMOR_DAMAGE(HudModule.ARMOR_STATUS, "showItemDamage", true),
+    ARMOR_MAX(HudModule.ARMOR_STATUS, "showMaxDamage", false),
+    ARMOR_HAND(HudModule.ARMOR_STATUS, "showEquippedItem", true),
+    ARMOR_OFFHAND(HudModule.ARMOR_STATUS, "showOffhandItem", false),
+    BLOCK_ID(HudModule.BLOCK_INDICATOR, "showBlockId", true),
+    CPS_RIGHT(HudModule.CPS, "right", true),
+    CPS_TEXT(HudModule.CPS, "showCPSText", true),
+    KEYS_MOUSE(HudModule.KEYSTROKES, "showMouse", true),
+    KEYS_JUMP(HudModule.KEYSTROKES, "showJump", true),
+    COUNT_APPLES(HudModule.ITEM_COUNTER, "goldenApple", true),
+    COUNT_PEARLS(HudModule.ITEM_COUNTER, "enderPearl", true),
+    COUNT_ARROWS(HudModule.ITEM_COUNTER, "arrows", true),
+    COUNT_TOTEMS(HudModule.ITEM_COUNTER, "totems", true),
+    COUNT_CRYSTALS(HudModule.ITEM_COUNTER, "endCrystal", true),
+    COUNT_SKIP_ZERO(HudModule.ITEM_COUNTER, "skipZero", true),
+    DEATH_CHAT(HudModule.DEATH_INFO, "displayCoordsInChat", false),
+    DEATH_SCREEN(HudModule.DEATH_INFO, "displayCoordsInDeathScreen", true),
+    DEATH_DIMENSION(HudModule.DEATH_INFO, "showDimension", true),
+    INVENTORY_HOTBAR(HudModule.INVENTORY, "showHotbar", false),
+    INVENTORY_COUNTS(HudModule.INVENTORY, "showCounts", true),
+    INVENTORY_DURABILITY(HudModule.INVENTORY, "showDurability", true),
+    INVENTORY_SKIP_EMPTY(HudModule.INVENTORY, "skipEmptySlots", false),
+    INVENTORY_HIDE_EMPTY(HudModule.INVENTORY, "hideWhenEmpty", true),
+    SHIELD_NAME(HudModule.SHIELD_STATUS, "showName", false),
+    SHIELD_DURABILITY(HudModule.SHIELD_STATUS, "showDurability", true),
+    SHIELD_COOLDOWN(HudModule.SHIELD_STATUS, "showCooldown", true),
+    SHIELD_OFFHAND(HudModule.SHIELD_STATUS, "offhandOnly", false),
+    SHIELD_COOLDOWN_ONLY(HudModule.SHIELD_STATUS, "cooldownOnly", false),
+    LIGHT_BLOCK(HudModule.LIGHT_LEVEL, "showBlockLight", true),
+    LIGHT_SKY(HudModule.LIGHT_LEVEL, "showSkyLight", true),
+    LIGHT_MAX(HudModule.LIGHT_LEVEL, "showMaximum", false),
+    LIGHT_BIOME(HudModule.LIGHT_LEVEL, "showBiome", false),
+    PACK_DESCRIPTION(HudModule.PACK_DISPLAY, "showDescription", true),
+    PACK_BUILTIN(HudModule.PACK_DISPLAY, "includeBuiltin", false),
+    PACK_HEADER(HudModule.PACK_DISPLAY, "showHeader", false),
+    SYSTEM_CPU(HudModule.SYSTEM_RESOURCES, "showCPU", true),
+    SYSTEM_HEAP(HudModule.SYSTEM_RESOURCES, "showRAM", true),
+    SYSTEM_MAX(HudModule.SYSTEM_RESOURCES, "showMaximumHeap", true),
+    SYSTEM_PERCENT(HudModule.SYSTEM_RESOURCES, "ramPercent", false),
+    SYSTEM_ALLOCATED(HudModule.SYSTEM_RESOURCES, "showAllocatedHeap", false),
+    FPS_REVERSED(HudModule.FPS,"reversed",false),
+    LIGHT_SKY_DARKEN(HudModule.LIGHT_LEVEL,"countSkyDarken",true),
+    LIGHT_HOLD_SOURCE(HudModule.LIGHT_LEVEL,"activateHoldingLightSource",false),
+    LIGHT_OFFHAND_SOURCE(HudModule.LIGHT_LEVEL,"holdingLightSourceOffhandOnly",false),
+    LIGHT_HOLD_PICKAXE(HudModule.LIGHT_LEVEL,"activateHoldingPickaxe",false),
+    INVENTORY_HUD(HudModule.INVENTORY,"inventoryHudEnabled",false),
+    INVENTORY_SLOT_BACKGROUND(HudModule.INVENTORY,"inventoryHudSlotBackground",true),
+    INVENTORY_SLOT_BORDER(HudModule.INVENTORY,"inventoryHudSlotBorder",false),
+    INVENTORY_HIGHLIGHT(HudModule.INVENTORY,"itemHighlighterEnabled",false),
+    INVENTORY_MARK_HOTBAR(HudModule.INVENTORY,"hotbarMarkDisplay",true),
+    INVENTORY_MARK_HOVER(HudModule.INVENTORY,"markHoverSeen",true),
+    INVENTORY_MARK_CLOSED(HudModule.INVENTORY,"markInventoryClosedSeen",true),
+    INVENTORY_MARK_EXISTING(HudModule.INVENTORY,"markExistingItems",true),
+    INVENTORY_HOTBAR_KEYS(HudModule.INVENTORY,"hotbarKeybindsEnabled",false),
+    INVENTORY_RARITY(HudModule.INVENTORY,"rarityBorderEnabled",false),
+    INVENTORY_RARITY_HOTBAR(HudModule.INVENTORY,"rarityBorderHotbar",true),
+    INVENTORY_DAMAGE_TEXT(HudModule.INVENTORY,"durabilityText",false),
+    INVENTORY_DAMAGE_HOTBAR(HudModule.INVENTORY,"durabilityTextHotbar",true),
+    INVENTORY_SEARCH(HudModule.INVENTORY,"inventorySearch",false),
+    INVENTORY_SEARCH_AUTO(HudModule.INVENTORY,"autoSelectSearch",true),
+    INVENTORY_SEARCH_RESET(HudModule.INVENTORY,"resetSearchBetweenScreens",false),
+    INVENTORY_PICKUP(HudModule.INVENTORY,"itemPickupEnabled",false),
+    INVENTORY_PICKUP_NAME(HudModule.INVENTORY,"itemPickupNameEnabled",true),
+    PACK_ICON(HudModule.PACK_DISPLAY,"showIcon",true),
+    PACK_ALIGN_RIGHT(HudModule.PACK_DISPLAY,"alignmentRight",false),
+    PACK_TITLE_SHADOW(HudModule.PACK_DISPLAY,"titleShadow",true),
+    PACK_DESCRIPTION_SHADOW(HudModule.PACK_DISPLAY,"descriptionShadow",true),
+    SYSTEM_GPU(HudModule.SYSTEM_RESOURCES,"showGPU",true),
+    SYSTEM_CPU_KEY(HudModule.SYSTEM_RESOURCES,"showCPUKey",true),
+    SYSTEM_GPU_KEY(HudModule.SYSTEM_RESOURCES,"showGPUKey",true),
+    SYSTEM_RAM_KEY(HudModule.SYSTEM_RESOURCES,"showRAMKey",true),
+    SYSTEM_ALIGN_RIGHT(HudModule.SYSTEM_RESOURCES,"alignmentRight",false),
+    COORD_BIOME(HudModule.COORDINATES,"showBiome",true),
+    COORD_CHUNKS(HudModule.COORDINATES,"showChunkCoordinates",false),
+    COORD_DIRECTION(HudModule.COORDINATES,"showDirection",true),
+    COORD_ANGLE(HudModule.COORDINATES,"showAngle",true),
+    COORD_XZ(HudModule.COORDINATES,"showXZCoordinates",true),
+    COORD_Y(HudModule.COORDINATES,"showYCoordinate",true),
+    COORD_SHOW_DECIMALS(HudModule.COORDINATES,"showCoordDecimals",false),
+    COORD_PREFIX(HudModule.COORDINATES,"showCoordPrefix",true),
+    COORD_BLOCKS(HudModule.COORDINATES,"showBlockCoordinates",false),
+    PING_DYNAMIC(HudModule.PING,"dynamicColor",false),
+    BLOCK_PROGRESS(HudModule.BLOCK_INDICATOR,"showBlockBreakingPercentage",true),
+    TIME_SYSTEM(HudModule.TIME,"showTime",true),
+    TIME_WORLD(HudModule.TIME,"showWorldTime",true),
+    TIME_DATE(HudModule.TIME,"showDate",false),
+    TIME_DAY(HudModule.TIME,"showWorldDay",true),
+    TIME_CLOCK(HudModule.TIME,"showWorldClock",true),
+    ARMOR_REQUIRE_DAMAGEABLE(HudModule.ARMOR_STATUS,"requireDamageableForHands",true),
+    POTION_NAME(HudModule.POTION_EFFECTS,"enableEffectName",true),
+    POTION_BLINK(HudModule.POTION_EFFECTS,"enableIconBlink",true),
+    POTION_HIDE_VANILLA(HudModule.POTION_EFFECTS,"hideVanillaEffects",true),
+    POTION_HIDE_INVENTORY(HudModule.POTION_EFFECTS,"hideInventoryStatus",true),
+    POTION_LOSS_SOUND(HudModule.POTION_EFFECTS,"effectLossSound",false);
+
+    public final HudModule module;
+    public final String id;
+    public final boolean defaultValue;
+
+    HudOption(HudModule module, String id, boolean defaultValue) {
+        this.module = module;
+        this.id = id;
+        this.defaultValue = defaultValue;
+    }
+
+    public String key() { return "lilac.option." + name().toLowerCase(java.util.Locale.ROOT); }
+    public boolean visible() {
+        switch(this) {
+            case BLOCK_OUTLINE_ALWAYS:return false; // Not consumed by the supplied reference block renderer.
+            case INVENTORY_HOTBAR:case INVENTORY_COUNTS:case INVENTORY_DURABILITY:case INVENTORY_SKIP_EMPTY:case INVENTORY_HIDE_EMPTY:
+            case SHIELD_NAME:case SHIELD_DURABILITY:case SHIELD_COOLDOWN:case SHIELD_OFFHAND:case SHIELD_COOLDOWN_ONLY:
+            case LIGHT_BLOCK:case LIGHT_SKY:case LIGHT_MAX:case LIGHT_BIOME:
+            case PACK_BUILTIN:case PACK_HEADER:case SYSTEM_MAX:case SYSTEM_ALLOCATED:return false;
+            case COUNT_APPLES:case COUNT_PEARLS:case COUNT_ARROWS:case COUNT_TOTEMS:case COUNT_CRYSTALS:
+            case TIME_DATE:case TIME_DAY:case TIME_CLOCK:case DEATH_DIMENSION:case ITEM_OFFHAND:return false;
+            default:return true;
+        }
+    }
+}
+
+
+

@@ -1,0 +1,36 @@
+{
+  "required": true,
+  "package": "dev.lilac.fabric.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "ScoreboardMixin", "TooltipViewportMixin", "TooltipScrollMixin",
+    "TextRendererAccessor",
+    "ZoomMixin",
+    "ZoomMouseMixin",
+    "BrightnessMixin",
+    "ClickInputMixin",
+    "InventoryScreenMixin",
+    "ItemPickupMixin",
+    "BlockBreakingAccessor",
+    "PotionHudMixin",
+    "PotionInventoryMixin",
+    "ShieldHeightMixin",
+    "ZoomOverlayMixin",
+    "LilacWorldMixin",
+    "LilacCameraMixin",
+    "LilacLookMixin",
+    "LilacWeatherMixin",
+    "LilacDespawnMixin",
+    "LilacCombatMixin",
+    "LilacCombatPacketMixin",
+    "LilacFovMixin",
+    "CustomFogMixin",
+    "CrosshairMixin",
+    "HitboxMixin",
+    "MouseStrokeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+

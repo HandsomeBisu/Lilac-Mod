@@ -1,0 +1,6411 @@
+{
+  "schema": 2,
+  "reference": {
+    "version": "stable/6c17534e",
+    "archiveSha256": "456053B7458EB7BDA28A96D33335A318282607C191CC26D39758D0D45AFED987",
+    "registry": "net/digitalingot/feather/uhb.java",
+    "registeredCount": 96,
+    "reviewedDate": "2026-11-15"
+  },
+  "notes": [
+    "Registry entries are the supplied build, not a claim of availability on every Minecraft version.",
+    "Settings are module-class annotations only; subordinate classes and platform conditions require review.",
+    "partial is implemented functionality with remaining parity differences; no module is certified identical.",
+    "VIEWMODEL currently maps only its shield-height feature to legacy Lilac shield_status.",
+    "User confirmed 2026-11-15: keep Minecraft 1.20.1; target all local features together.",
+    "User deferred Dawn-account/server-dependent friends, chat, voice and cosmetic services.",
+    "Time Changer currently uses the original 06:00/18:00 fallback; Dawn authenticated geolocation/sunrise lookup is deferred with online service integration.",
+    "0.1.24: BLOCK_OVERLAY settings include the verified esn base class; other entries still require inherited-setting review. Chroma and Team Tracker parity remain incomplete."
+  ],
+  "modules": [
+    {
+      "referenceId": "CORE",
+      "source": "net/digitalingot/feather/iax.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "mainColor",
+          "type": "Color",
+          "default": "255/198/0"
+        },
+        {
+          "key": "menuLogoColor",
+          "type": "Color",
+          "default": "255/255/255"
+        },
+        {
+          "key": "borderlessFullscreen",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "disableHotbarLooping",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "favoriteWorlds",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "deleteWorldToTrash",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "sendWarningToastInChat",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "translateFormattingCodes",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "serverSearchBar",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "serverDrag",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "serverFolders",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "serverFolderClickJoin",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "directJoinPreview",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "serverBanners",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "hideSponsoredServers",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "hideServerEvents",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "serverGeolocation",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "serverCountryPlacement",
+          "type": "iax.vj.vj",
+          "default": "top"
+        },
+        {
+          "key": "serverLocationTooltip",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "locationTooltipPlace",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "locationTooltipISP",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "serverCountryBorder",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "serverCountryBorderColor",
+          "type": "sls",
+          "default": "false/180/180/180"
+        },
+        {
+          "key": "serverCountryBorderThickness",
+          "type": "double",
+          "default": "0.5"
+        },
+        {
+          "key": "chromaMode",
+          "type": "rjq",
+          "default": "normal"
+        },
+        {
+          "key": "chromaSpeed",
+          "type": "double",
+          "default": "10"
+        },
+        {
+          "key": "chromaScale1",
+          "type": "double",
+          "default": "1.75"
+        },
+        {
+          "key": "showModsInChat",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "showModsInInventory",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "backgroundRadius",
+          "type": "int",
+          "default": "4"
+        },
+        {
+          "key": "modPreviewBackground",
+          "type": "iax.vj.er",
+          "default": "mountains"
+        },
+        {
+          "key": "originalMenuToggle",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "disableFeatherPauseScreen",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "leaveConfirm",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "uiScaling",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "uiQuality",
+          "type": "vr",
+          "default": "ultra"
+        },
+        {
+          "key": "militaryTime",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "featherIconPlacement",
+          "type": "iax.vj.fi",
+          "default": "bottomright"
+        },
+        {
+          "key": "keyHudEditor",
+          "type": "lsv",
+          "default": "10016"
+        },
+        {
+          "key": "snappingLineColor",
+          "type": "Color",
+          "default": "128/255/255/255"
+        },
+        {
+          "key": "snappingLineWidth",
+          "type": "int",
+          "default": "1"
+        },
+        {
+          "key": "snappingMagnetRadius",
+          "type": "int",
+          "default": "6"
+        },
+        {
+          "key": "scalingStep",
+          "type": "double",
+          "default": "0.05"
+        },
+        {
+          "key": "scrollScaleLinger",
+          "type": "int",
+          "default": "4"
+        },
+        {
+          "key": "portalSound",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "customDropStack",
+          "type": "lsv",
+          "default": "17"
+        },
+        {
+          "key": "serverLeaveKeybind",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "toggleModKeybinds",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "inactiveFPS",
+          "type": "int",
+          "default": "30"
+        },
+        {
+          "key": "limitWhenUnfocused",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "limitWhenIdle",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "idleMinutes",
+          "type": "int",
+          "default": "5"
+        },
+        {
+          "key": "idleSeconds",
+          "type": "int",
+          "default": "0"
+        },
+        {
+          "key": "modMenuRedesign",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "modMenuRedesignCompact",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "hudRail",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "enableDeveloperSettings",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "allowUnwhitelistedServerUi",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "ZOOM",
+      "source": "net/digitalingot/feather/fup.java",
+      "lilacId": "zoom",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "zoomMode",
+          "type": "fup.vj.lh",
+          "default": "hold"
+        },
+        {
+          "key": "keyZoom",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "startZoomLevel",
+          "type": "double",
+          "default": "76.5"
+        },
+        {
+          "key": "sensitivityMode",
+          "type": "fup.vj.vj",
+          "default": "dynamic"
+        },
+        {
+          "key": "staticMovementSensitivity",
+          "type": "double",
+          "default": "100"
+        },
+        {
+          "key": "scrollZoom",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "scrollSensitivity",
+          "type": "double",
+          "default": "0.5"
+        },
+        {
+          "key": "smoothScrollOut",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "keyZoomIn",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "keyZoomOut",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "keyZoomAmount",
+          "type": "double",
+          "default": "0.5"
+        },
+        {
+          "key": "smoothZoom",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "smoothZoomEasing",
+          "type": "urc",
+          "default": "outQuint"
+        },
+        {
+          "key": "smoothMovement",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "spyglassRequirement",
+          "type": "fup.vj.fi",
+          "default": "none"
+        },
+        {
+          "key": "spyglassTexture",
+          "type": "fup.vj.er",
+          "default": "no_change"
+        },
+        {
+          "key": "spyglassSounds",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "spyglassSoundVolume",
+          "type": "int",
+          "default": "80"
+        }
+      ]
+    },
+    {
+      "referenceId": "AUTO_TEXT",
+      "source": "net/digitalingot/feather/huz.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "keyOpenGui",
+          "type": "lsv",
+          "default": "77"
+        }
+      ]
+    },
+    {
+      "referenceId": "CROSSHAIR",
+      "source": "net/digitalingot/feather/rqc.java",
+      "lilacId": "crosshair",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "type",
+          "type": "rqc.vj.vj",
+          "default": "cross"
+        },
+        {
+          "key": "ignoreGuiScale",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "size2",
+          "type": "int",
+          "default": "5"
+        },
+        {
+          "key": "gap",
+          "type": "int",
+          "default": "3"
+        },
+        {
+          "key": "thickness",
+          "type": "int",
+          "default": "1"
+        },
+        {
+          "key": "color",
+          "type": "sls",
+          "default": "false/255/255/255/255"
+        },
+        {
+          "key": "invertColor",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "colorAllyEnemy",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "allyColor",
+          "type": "Color",
+          "default": "0/255/0/255"
+        },
+        {
+          "key": "enemyColor",
+          "type": "Color",
+          "default": "255/0/0/255"
+        },
+        {
+          "key": "differentReachable",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "reachableType",
+          "type": "rqc.vj.vj",
+          "default": "crossWithCorner"
+        },
+        {
+          "key": "dot",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "dotColor",
+          "type": "sls",
+          "default": "false/255/255/255/255"
+        },
+        {
+          "key": "outline",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "outlineThickness",
+          "type": "int",
+          "default": "1"
+        },
+        {
+          "key": "outlineColor",
+          "type": "sls",
+          "default": "false/0/0/0/255"
+        },
+        {
+          "key": "disableWhenRestricted",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "removeCrosshairInPerspective1",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "disableBowZoom",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "disableWhenWithoutTarget",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "overrideDisableWithTool",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "disableDotWhenUnsuitableTool",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "disableDotWhenNoCritMob",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "CPS",
+      "source": "net/digitalingot/feather/kwr.java",
+      "lilacId": "cps",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "digits",
+          "type": "int",
+          "default": null
+        },
+        {
+          "key": "right",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showCPSText",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "lineColor",
+          "type": "sls",
+          "default": "false/0/0/0"
+        }
+      ]
+    },
+    {
+      "referenceId": "ARMOR_STATUS",
+      "source": "net/digitalingot/feather/rgp.java",
+      "lilacId": "armor_status",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "displayStyle",
+          "type": "rfn",
+          "default": "vanilla"
+        },
+        {
+          "key": "color",
+          "type": "sls",
+          "default": null
+        },
+        {
+          "key": "dynamicColor",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "damageDisplayType",
+          "type": "rgp.vj.vj",
+          "default": "value"
+        },
+        {
+          "key": "damageTextSize",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "toolLocation",
+          "type": "rgp.vj.lh",
+          "default": "bottom"
+        },
+        {
+          "key": "textAlignment",
+          "type": "rgp.vj.er",
+          "default": "right"
+        },
+        {
+          "key": "listMode",
+          "type": "rgp.vj.fi",
+          "default": "vertical"
+        },
+        {
+          "key": "spacing",
+          "type": "int",
+          "default": "2"
+        },
+        {
+          "key": "background",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "backgroundColor",
+          "type": "Color",
+          "default": "7/7/7/146"
+        },
+        {
+          "key": "border",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "borderColor",
+          "type": "Color",
+          "default": "0/0/0/255"
+        },
+        {
+          "key": "borderThickness1",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "requireDamageableForHands",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "enableItemName",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showItemDamage",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showMaxDamage",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showDamageOverlay",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showEquippedItem",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showOffhandItem",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "ARMOR_BAR",
+      "source": "net/digitalingot/feather/tml.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "materialColor",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "leatherColor",
+          "type": "Color",
+          "default": "104/63/34"
+        },
+        {
+          "key": "goldColor",
+          "type": "Color",
+          "default": "234/238/87"
+        },
+        {
+          "key": "diamondColor",
+          "type": "Color",
+          "default": "74/237/217"
+        },
+        {
+          "key": "netheriteColor",
+          "type": "Color",
+          "default": "76/68/73"
+        },
+        {
+          "key": "protectionGlint",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "allProtectionColor",
+          "type": "Color",
+          "default": "0/255/255/100"
+        },
+        {
+          "key": "fireProtectionColor",
+          "type": "Color",
+          "default": "255/165/0/100"
+        },
+        {
+          "key": "blastProtectionColor",
+          "type": "Color",
+          "default": "255/255/0/100"
+        },
+        {
+          "key": "projectileProtectionColor",
+          "type": "Color",
+          "default": "255/0/255/100"
+        },
+        {
+          "key": "showArmorLow",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "armorLowPercent",
+          "type": "double",
+          "default": "0.2"
+        },
+        {
+          "key": "armorLowColor",
+          "type": "Color",
+          "default": "255/0/0"
+        },
+        {
+          "key": "showMending",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "mendingColor",
+          "type": "Color",
+          "default": "255/255/255"
+        },
+        {
+          "key": "showThorns",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "thornsColor",
+          "type": "Color",
+          "default": "50/50/50"
+        }
+      ]
+    },
+    {
+      "referenceId": "BOSS_BAR",
+      "source": "net/digitalingot/feather/pfz.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "textShadow1",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "overwriteColor",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "textColor",
+          "type": "sls",
+          "default": "false/255/255/255"
+        }
+      ]
+    },
+    {
+      "referenceId": "COMBO_DISPLAY",
+      "source": "net/digitalingot/feather/mvg.java",
+      "lilacId": "combo_display",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "labelMode",
+          "type": "ivu",
+          "default": "suffix"
+        },
+        {
+          "key": "renderNoCombo",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "COORDINATES",
+      "source": "net/digitalingot/feather/eyw.java",
+      "lilacId": "coordinates",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "copyCoordinates",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "orientation",
+          "type": "eyw.fi.fi",
+          "default": "vertical"
+        },
+        {
+          "key": "alignment",
+          "type": "eyw.fi.vj",
+          "default": "left"
+        },
+        {
+          "key": "formatColor",
+          "type": "sls",
+          "default": "false/255/255/85"
+        },
+        {
+          "key": "keysColor",
+          "type": "sls",
+          "default": "false/85/255/255"
+        },
+        {
+          "key": "valuesColor",
+          "type": "sls",
+          "default": "false/255/255/255"
+        },
+        {
+          "key": "textShadow",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showMovementDirection",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showCoordinates",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "formattedCoordinates",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showXZCoordinates",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showYCoordinate",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showCoordDecimals",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "decimalPlaces",
+          "type": "int",
+          "default": "2"
+        },
+        {
+          "key": "showCoordPrefix",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showBlockCoordinates",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showChunkCoordinates",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showBiome",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showChunkCounter",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showDirection",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showAngle",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "streamlineOther",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "formattedChunk",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showKeyChunk",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showKeyBiome",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showKeyCounter",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "DIRECTION",
+      "source": "net/digitalingot/feather/inq.java",
+      "lilacId": "direction",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "type",
+          "type": "inq.er",
+          "default": "default"
+        },
+        {
+          "key": "markerSize",
+          "type": "int",
+          "default": "3"
+        },
+        {
+          "key": "shadow",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "visibleDegrees",
+          "type": "int",
+          "default": "200"
+        },
+        {
+          "key": "width",
+          "type": "int",
+          "default": "200"
+        },
+        {
+          "key": "backgroundColor",
+          "type": "Color",
+          "default": "7/7/7/100"
+        },
+        {
+          "key": "directionColor",
+          "type": "sls",
+          "default": "false/255/255/255"
+        },
+        {
+          "key": "markerColor",
+          "type": "Color",
+          "default": "255/255/255"
+        },
+        {
+          "key": "displayWaypointDots",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "DISCORD",
+      "source": "net/digitalingot/feather/wjp.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "showVersion",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showWorld",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showDimension",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showBiome",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showRiding",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showServer",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "hypixelGamemode",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "FPS",
+      "source": "net/digitalingot/feather/zop.java",
+      "lilacId": "fps",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "reversed",
+          "type": "boolean",
+          "default": null
+        }
+      ]
+    },
+    {
+      "referenceId": "ITEM_COUNTER",
+      "source": "net/digitalingot/feather/byq.java",
+      "lilacId": "item_counter",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "displayMode",
+          "type": "byq.vj.vj",
+          "default": "horizontal"
+        },
+        {
+          "key": "textAlignment1",
+          "type": "byq.vj.fi",
+          "default": "embed"
+        },
+        {
+          "key": "skipZero",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "ITEM_INFO",
+      "source": "net/digitalingot/feather/ebx.java",
+      "lilacId": "item_info",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "count",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "minToShow",
+          "type": "int",
+          "default": "2"
+        },
+        {
+          "key": "countColor",
+          "type": "sls",
+          "default": "false/192/192/192"
+        },
+        {
+          "key": "removePrefix",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "enchants",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "enchantsColor",
+          "type": "sls",
+          "default": "false/192/192/192"
+        },
+        {
+          "key": "durability",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "durabilityColor",
+          "type": "sls",
+          "default": "false/192/192/192"
+        },
+        {
+          "key": "durabilityAlert",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "durabilityPercent",
+          "type": "double",
+          "default": "0.2"
+        },
+        {
+          "key": "durabilityAlertColor",
+          "type": "sls",
+          "default": "false/255/0/0"
+        },
+        {
+          "key": "durabilityAlertSound",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "durabilityAlertVolume",
+          "type": "int",
+          "default": "80"
+        },
+        {
+          "key": "container",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "containerColor",
+          "type": "sls",
+          "default": "false/192/192/192"
+        },
+        {
+          "key": "text",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "textColor",
+          "type": "sls",
+          "default": "false/192/192/192"
+        },
+        {
+          "key": "fadeOut",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "fadeOutTime",
+          "type": "double",
+          "default": "1.5"
+        },
+        {
+          "key": "textShadow",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "CUSTOM_CHAT",
+      "source": "net/digitalingot/feather/wmo.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "DAWN_chatTextOpacity",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "DAWN_chatScale",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "DAWN_chatWidth",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "DAWN_chatLineSpacing",
+          "type": "double",
+          "default": "0.0"
+        },
+        {
+          "key": "DAWN_keyToggleChat",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "unlimitedScrollback",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "DAWN_copyOnClick",
+          "type": "lsv",
+          "default": "17,100002"
+        },
+        {
+          "key": "DAWN_backgroundColor",
+          "type": "Color",
+          "default": "0/0/0/128"
+        },
+        {
+          "key": "DAWN_textShadow",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "DAWN_keepHistory",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "DAWN_stackMessages",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "DAWN_consecutiveMessagesOnly",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "DAWN_mentionHighlight",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "DAWN_mentionHighlightBackground",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "DAWN_mentionBackgroundColor",
+          "type": "Color",
+          "default": "0/235/0/145"
+        },
+        {
+          "key": "DAWN_mentionHighlightChangeTextColor",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "DAWN_mentionTextColor",
+          "type": "oiy",
+          "default": "green"
+        },
+        {
+          "key": "DAWN_mentionBold",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "DAWN_mentionOwnMessage",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "DAWN_mentionSound",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "DAWN_mentionSoundVolume",
+          "type": "int",
+          "default": "80"
+        },
+        {
+          "key": "DAWN_customMentionTriggers",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "DAWN_customTriggerText1",
+          "type": "String",
+          "default": null
+        },
+        {
+          "key": "DAWN_customTriggerText2",
+          "type": "String",
+          "default": null
+        },
+        {
+          "key": "DAWN_customTriggerText3",
+          "type": "String",
+          "default": null
+        },
+        {
+          "key": "DAWN_hideRedIndicators",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "DAWN_hideYellowIndicators",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "DAWN_hideGreyIndicators",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "removeAngleBrackets",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "chatSearch",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "focusSearchKey",
+          "type": "lsv",
+          "default": "17,70"
+        },
+        {
+          "key": "edgelessChat",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "smoothChat",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "speed",
+          "type": "int",
+          "default": "200"
+        },
+        {
+          "key": "smoothInputBar",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "smoothInputDuration",
+          "type": "int",
+          "default": "170"
+        },
+        {
+          "key": "smoothInputOffset",
+          "type": "int",
+          "default": "8"
+        },
+        {
+          "key": "inputEasing",
+          "type": "wmo.vj.vj",
+          "default": "other"
+        },
+        {
+          "key": "otherEasing",
+          "type": "urc",
+          "default": "inOutQuad"
+        },
+        {
+          "key": "chatTabs",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "chatTabMenuKey",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "chatCalc",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "chatCalcPlaces",
+          "type": "int",
+          "default": "3"
+        },
+        {
+          "key": "chatCalcInput",
+          "type": "oiy",
+          "default": "aqua"
+        },
+        {
+          "key": "chatCalcOutput",
+          "type": "oiy",
+          "default": "gray"
+        },
+        {
+          "key": "chatCalcError",
+          "type": "oiy",
+          "default": "red"
+        },
+        {
+          "key": "displayChatAvatars",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "circularAvatars",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "alignChat",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "doFeatherTranslation",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "language",
+          "type": "xxs",
+          "default": "english"
+        },
+        {
+          "key": "addTimeStamps",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "timeFormat",
+          "type": "xbq",
+          "default": "HH:mm"
+        },
+        {
+          "key": "timeColor",
+          "type": "oiy",
+          "default": "green"
+        }
+      ]
+    },
+    {
+      "referenceId": "KEYSTROKES",
+      "source": "net/digitalingot/feather/kpw.java",
+      "lilacId": "keystrokes",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "direction",
+          "type": "kpw.iq.er",
+          "default": "down"
+        },
+        {
+          "key": "animType",
+          "type": "kpw.iq.vj",
+          "default": "fill"
+        },
+        {
+          "key": "fadeTime",
+          "type": "double",
+          "default": "150"
+        },
+        {
+          "key": "clicksDisplayMode",
+          "type": "kpw.iq.lh",
+          "default": "names"
+        },
+        {
+          "key": "jumpDisplayMode",
+          "type": "kpw.iq.lh",
+          "default": "arrows"
+        },
+        {
+          "key": "keysDisplayMode",
+          "type": "kpw.iq.lh",
+          "default": "names"
+        },
+        {
+          "key": "cpsDisplayMode",
+          "type": "kpw.iq.fi",
+          "default": "separate"
+        },
+        {
+          "key": "cpsDigits",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "backgroundActiveColor",
+          "type": "Color",
+          "default": "255/255/255/53"
+        },
+        {
+          "key": "textColor",
+          "type": "sls",
+          "default": "false/255/255/255/255"
+        },
+        {
+          "key": "textActiveColor",
+          "type": "sls",
+          "default": "false/0/145/237"
+        },
+        {
+          "key": "textShadow",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "PACK_DISPLAY",
+      "source": "net/digitalingot/feather/bvc.java",
+      "lilacId": "pack_display",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "orientation",
+          "type": "bvc.er.vj",
+          "default": "vertical"
+        },
+        {
+          "key": "alignment",
+          "type": "bvc.er.fi",
+          "default": "left"
+        },
+        {
+          "key": "showIcon",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "titleColor",
+          "type": "sls",
+          "default": "false/255/255/255/255"
+        },
+        {
+          "key": "titleShadow",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showDescription",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "descriptionColor",
+          "type": "sls",
+          "default": "false/128/128/128/255"
+        },
+        {
+          "key": "descriptionShadow",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "TABLIST",
+      "source": "net/digitalingot/feather/vll.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "disableHeader",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "disableFooter",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "disablePlayerHeads",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "displayPingAsNumber",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "hoistSelf1",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "extendTablist",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "toggleTablist",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "renderHatLayer",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "backgroundColor",
+          "type": "Color",
+          "default": "7/7/7/146"
+        },
+        {
+          "key": "rowColor",
+          "type": "Color",
+          "default": "255/255/255/64"
+        },
+        {
+          "key": "staticPingColor",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "pingColor",
+          "type": "Color",
+          "default": "255/255/255"
+        }
+      ]
+    },
+    {
+      "referenceId": "PING",
+      "source": "net/digitalingot/feather/efg.java",
+      "lilacId": "ping",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "badPingColorChangeRate",
+          "type": "int",
+          "default": "25"
+        },
+        {
+          "key": "dynamicColor",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "POTION_EFFECTS",
+      "source": "net/digitalingot/feather/amz.java",
+      "lilacId": "potion_effects",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "displayStyle",
+          "type": "rfn",
+          "default": "feather"
+        },
+        {
+          "key": "displayMode",
+          "type": "amz.vj.vj",
+          "default": "vertical"
+        },
+        {
+          "key": "textAlignment",
+          "type": "amz.vj.fi",
+          "default": "right"
+        },
+        {
+          "key": "durationShorthand",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "durationBlinkSeconds",
+          "type": "int",
+          "default": "10"
+        },
+        {
+          "key": "effectLossSound",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "effectLossSoundVolume",
+          "type": "int",
+          "default": "50"
+        },
+        {
+          "key": "durationColor",
+          "type": "sls",
+          "default": null
+        },
+        {
+          "key": "useCustomEffectNameColor",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "effectNameColor",
+          "type": "sls",
+          "default": null
+        },
+        {
+          "key": "enableEffectName",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showAmplifier",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "enableIconBlink",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "hideInventoryStatus",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "hideVanillaEffects",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "textShadow",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "MOUSE_STROKES",
+      "source": "net/digitalingot/feather/woj.java",
+      "lilacId": "mouse_strokes",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "sensitivity",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "backgroundColor",
+          "type": "Color",
+          "default": "0/0/0/100"
+        },
+        {
+          "key": "mainColor",
+          "type": "Color",
+          "default": "221/53/56"
+        },
+        {
+          "key": "width",
+          "type": "transient int",
+          "default": "60"
+        },
+        {
+          "key": "height",
+          "type": "transient int",
+          "default": "30"
+        }
+      ]
+    },
+    {
+      "referenceId": "REACH_DISPLAY",
+      "source": "net/digitalingot/feather/bda.java",
+      "lilacId": "reach_display",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "digits",
+          "type": "int",
+          "default": "1"
+        },
+        {
+          "key": "labelMode",
+          "type": "ivu",
+          "default": "suffix"
+        },
+        {
+          "key": "renderNoHit",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "BLOCK_INDICATOR",
+      "source": "net/digitalingot/feather/waa.java",
+      "lilacId": "block_indicator",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "indicatorRange",
+          "type": "int",
+          "default": "12"
+        },
+        {
+          "key": "showBlockBreakingPercentage",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "SCOREBOARD",
+      "source": "net/digitalingot/feather/duo.java",
+      "lilacId": "scoreboard",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "showNumbers",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "disableCornerRadius",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "textColor",
+          "type": "sls",
+          "default": "false/255/255/255"
+        },
+        {
+          "key": "textShadow",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "titleBackgroundColor",
+          "type": "Color",
+          "default": "0/0/0/96"
+        }
+      ],
+      "implementationNotes": "Initial Lilac implementation; full reference parity has not been reviewed for this batch."
+    },
+    {
+      "referenceId": "TIME",
+      "source": "net/digitalingot/feather/xdq.java",
+      "lilacId": "time",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "orientation",
+          "type": "eyw.fi.fi",
+          "default": "vertical"
+        },
+        {
+          "key": "alignment",
+          "type": "eyw.fi.vj",
+          "default": "left"
+        },
+        {
+          "key": "showTime",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "timeFormat",
+          "type": "xdq.fi.lh",
+          "default": "12"
+        },
+        {
+          "key": "dateFormat",
+          "type": "xdq.fi.fi",
+          "default": "none"
+        },
+        {
+          "key": "timeColor",
+          "type": "sls",
+          "default": "false/255/255/255"
+        },
+        {
+          "key": "showWorldTime",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "worldFormat",
+          "type": "xdq.fi.nm",
+          "default": "both"
+        },
+        {
+          "key": "worldTimeColor",
+          "type": "sls",
+          "default": "false/255/255/255"
+        },
+        {
+          "key": "textShadow",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "TNT_TIMER",
+      "source": "net/digitalingot/feather/grd.java",
+      "lilacId": "tnt_timer",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "decimals",
+          "type": "int",
+          "default": "2"
+        },
+        {
+          "key": "staticColor",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "timeColor",
+          "type": "sls",
+          "default": null
+        },
+        {
+          "key": "textShadow",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "SERVER_ADDRESS",
+      "source": "net/digitalingot/feather/tvi.java",
+      "lilacId": "server_address",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "showIcon",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showPlayTime",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showHours",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showSeconds",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "RECONNECT",
+      "source": "net/digitalingot/feather/asz.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "autoreconnect",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "attempts",
+          "type": "int",
+          "default": "3"
+        },
+        {
+          "key": "delay",
+          "type": "double",
+          "default": "5"
+        },
+        {
+          "key": "incrementDelay",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "increment",
+          "type": "double",
+          "default": "5"
+        },
+        {
+          "key": "maxDelay",
+          "type": "double",
+          "default": "20"
+        }
+      ]
+    },
+    {
+      "referenceId": "SNAPLOOK",
+      "source": "net/digitalingot/feather/bdy.java",
+      "lilacId": "snaplook",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "holdKey",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "keyBind",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "viewMode",
+          "type": "bdy.vj.vj",
+          "default": "third"
+        },
+        {
+          "key": "secondKeyBind",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "secondViewMode",
+          "type": "bdy.vj.vj",
+          "default": "forward"
+        }
+      ]
+    },
+    {
+      "referenceId": "COLOR_SATURATION",
+      "source": "net/digitalingot/feather/cli.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "hue",
+          "type": "double",
+          "default": "0"
+        },
+        {
+          "key": "saturation",
+          "type": "double",
+          "default": "0"
+        },
+        {
+          "key": "brightness",
+          "type": "double",
+          "default": "0"
+        },
+        {
+          "key": "contrast",
+          "type": "double",
+          "default": "0"
+        }
+      ]
+    },
+    {
+      "referenceId": "SEARCH_KEYBIND",
+      "source": "net/digitalingot/feather/mph.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "keybind",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "entryCount",
+          "type": "int",
+          "default": "5"
+        },
+        {
+          "key": "hideBound",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "TOGGLE_SPRINT",
+      "source": "net/digitalingot/feather/bdg.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "toggleSprint",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "toggleSneak",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "toggleSneakKey",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "blockSprintWhenFlying",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "flyBoostToggle",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "flyBoostAmount",
+          "type": "int",
+          "default": "1"
+        },
+        {
+          "key": "hideText",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "sneakingKeyHeldText",
+          "type": "String",
+          "default": "Sneaking (Key Held)"
+        },
+        {
+          "key": "sneakingToggledText",
+          "type": "String",
+          "default": "Sneaking (Toggled)"
+        },
+        {
+          "key": "sprintingKeyHeldText",
+          "type": "String",
+          "default": "Sprinting (Key Held)"
+        },
+        {
+          "key": "sprintingToggledText",
+          "type": "String",
+          "default": "Sprinting (Toggled)"
+        },
+        {
+          "key": "sprintingVanillaText",
+          "type": "String",
+          "default": "Sprinting (Vanilla)"
+        },
+        {
+          "key": "flyingText",
+          "type": "String",
+          "default": "Flying"
+        }
+      ]
+    },
+    {
+      "referenceId": "MOTION_BLUR",
+      "source": "net/digitalingot/feather/nzx.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "blurAmount",
+          "type": "double",
+          "default": "50"
+        }
+      ]
+    },
+    {
+      "referenceId": "SATURATION",
+      "source": "net/digitalingot/feather/xcn.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "animationSpeed",
+          "type": "int",
+          "default": "10"
+        },
+        {
+          "key": "tooltipFoodValues",
+          "type": "xcn.fi.vj",
+          "default": "shiftOnly"
+        },
+        {
+          "key": "foodGainOverlay",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "colorSaturation",
+          "type": "sls",
+          "default": "false/255/0/0"
+        },
+        {
+          "key": "colorSaturationGainOverlay",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "colorSaturationOverlay",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "colorTooltipSaturation",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "saturationGainOverlay",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "saturationOverlay",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "healthGainOverlay",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "naturalRegen",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "HYPIXEL",
+      "source": "net/digitalingot/feather/slh.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "autoFriendEnabled",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "friendMessages",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "autoTipEnabled",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "autoTipInterval",
+          "type": "int",
+          "default": "900"
+        },
+        {
+          "key": "autoGGEnabled",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "autoGGDelay",
+          "type": "int",
+          "default": "20"
+        },
+        {
+          "key": "ggString",
+          "type": "String",
+          "default": "/ac gg"
+        },
+        {
+          "key": "antiGGEnabled",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "antiLobbyJoinEnabled",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "levelHeadEnabled",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "levelHeadShowSelf",
+          "type": "sls",
+          "default": "false/255/255/0"
+        },
+        {
+          "key": "levelHeadPrefixEnabled",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "levelHeadPrefixText",
+          "type": "String",
+          "default": "Level:"
+        },
+        {
+          "key": "levelHeadPrefixColor",
+          "type": "sls",
+          "default": "false/0/255/255"
+        },
+        {
+          "key": "levelHeadSuffixEnabled",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "levelHeadSuffixText",
+          "type": "String",
+          "default": "Level"
+        },
+        {
+          "key": "levelHeadSuffixColor",
+          "type": "sls",
+          "default": "false/0/255/255"
+        },
+        {
+          "key": "oofModEnabled",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "selectedSound",
+          "type": "String",
+          "default": "oof.wav"
+        },
+        {
+          "key": "volume",
+          "type": "int",
+          "default": "10"
+        }
+      ]
+    },
+    {
+      "referenceId": "WAYPOINTS",
+      "source": "net/digitalingot/feather/qqt.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "waypointCreateKey",
+          "type": "lsv",
+          "default": "59"
+        },
+        {
+          "key": "waypointMenuKey",
+          "type": "lsv",
+          "default": "192"
+        },
+        {
+          "key": "toggleWaypointsKey",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "showBeam",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "beamScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "showName",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "nameScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "createWaypointOnDeath",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "BLOCK_OVERLAY",
+      "source": "net/digitalingot/feather/yag.java",
+      "lilacId": "block_overlay",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "shapeMode",
+          "type": "esn.fi",
+          "default": "dynamic"
+        },
+        {
+          "key": "fill",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "seeThrough",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showSide",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "sideOverride",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showOutline",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "outlineMode",
+          "type": "esn.vj",
+          "default": "normal"
+        },
+        {
+          "key": "disableWhenRestricted",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "fillColor",
+          "type": "sls",
+          "default": "false/255/255/255/125"
+        },
+        {
+          "key": "sideColorOverride",
+          "type": "sls",
+          "default": "false/200/200/200/150"
+        },
+        {
+          "key": "outlineThickness",
+          "type": "int",
+          "default": "25"
+        },
+        {
+          "key": "outlineColor",
+          "type": "sls",
+          "default": "false/255/255/255"
+        },
+        {
+          "key": "outlineShowAlways",
+          "type": "boolean",
+          "default": "true"
+        }
+      ],
+      "settingsSource": "net/digitalingot/feather/esn.java (inherited by yag)",
+      "parityNotes": [
+        "outlineShowAlways is declared in Dawn settings but unused by the supplied renderer; it remains hidden in Lilac.",
+        "Chroma and Team Tracker integration are not yet ported."
+      ]
+    },
+    {
+      "referenceId": "CULL_LOGS",
+      "source": "net/digitalingot/feather/ese.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "minLogsBeforeCull",
+          "type": "int",
+          "default": "3"
+        },
+        {
+          "key": "cullDelayType",
+          "type": "ese.vj.vj",
+          "default": "days"
+        },
+        {
+          "key": "cullDelayAmount",
+          "type": "int",
+          "default": "3"
+        },
+        {
+          "key": "showNotification",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "FOV_CHANGER",
+      "source": "net/digitalingot/feather/lyw.java",
+      "lilacId": "fov_changer",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "bowZoomModifier",
+          "type": "double",
+          "default": null
+        },
+        {
+          "key": "flyingModifier",
+          "type": "double",
+          "default": null
+        },
+        {
+          "key": "slownessModifier",
+          "type": "double",
+          "default": null
+        },
+        {
+          "key": "sprintModifier",
+          "type": "double",
+          "default": null
+        },
+        {
+          "key": "swiftnessModifier",
+          "type": "double",
+          "default": null
+        }
+      ]
+    },
+    {
+      "referenceId": "ITEM_DESPAWN",
+      "source": "net/digitalingot/feather/rnd.java",
+      "lilacId": "item_despawn",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "itemLifetimeSeconds",
+          "type": "int",
+          "default": "300"
+        },
+        {
+          "key": "flashLifetimeMaxSeconds",
+          "type": "int",
+          "default": "20"
+        },
+        {
+          "key": "flashRateTicks",
+          "type": "int",
+          "default": "10"
+        },
+        {
+          "key": "dynamicFlashRate",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "minDynamicFlashTicks",
+          "type": "int",
+          "default": "5"
+        }
+      ]
+    },
+    {
+      "referenceId": "TPS",
+      "source": "net/digitalingot/feather/fsf.java",
+      "lilacId": "tps",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "dynamicColor",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "reversed",
+          "type": "boolean",
+          "default": null
+        }
+      ]
+    },
+    {
+      "referenceId": "CUSTOM_FOG",
+      "source": "net/digitalingot/feather/fmj.java",
+      "lilacId": "custom_fog",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "noFog",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "blockBlindnessAndDarkness",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "fogDistMult",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "fogMinDistOverride1",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "fogMinDistMult1",
+          "type": "double",
+          "default": "0.8"
+        },
+        {
+          "key": "overrideFogColor",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "fogColor",
+          "type": "Color",
+          "default": "255/255/255"
+        },
+        {
+          "key": "water",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "fogDensityWater",
+          "type": "int",
+          "default": null
+        },
+        {
+          "key": "lava",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "fogDensityLava",
+          "type": "int",
+          "default": null
+        }
+      ]
+    },
+    {
+      "referenceId": "INVENTORY",
+      "source": "net/digitalingot/feather/jgy.java",
+      "lilacId": "inventory",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "itemHighlighterEnabled",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "itemHighlighterColor",
+          "type": "Color",
+          "default": "255/255/0"
+        },
+        {
+          "key": "itemHighlighterScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "hotbarMarkDisplay",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "markHoverSeen",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "markInventoryClosedSeen",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "markExistingItems",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "itemPickupAlignment",
+          "type": "jgy.fi.vj",
+          "default": "left"
+        },
+        {
+          "key": "itemPickupDirection",
+          "type": "jgy.fi.fi",
+          "default": "down"
+        },
+        {
+          "key": "itemPickupNameEnabled",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "itemPickupMaxEntries",
+          "type": "int",
+          "default": "6"
+        },
+        {
+          "key": "itemPickupFadeIn",
+          "type": "double",
+          "default": "0.2"
+        },
+        {
+          "key": "itemPickupFadeOut",
+          "type": "double",
+          "default": "0.2"
+        },
+        {
+          "key": "itemPickupRemovalDelay",
+          "type": "double",
+          "default": "4"
+        },
+        {
+          "key": "itemPickupbackground",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "backgroundColor",
+          "type": "Color",
+          "default": "7/7/7/146"
+        },
+        {
+          "key": "itemPickupBorder",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "itemPickupBorderColor",
+          "type": "Color",
+          "default": "0/0/0/255"
+        },
+        {
+          "key": "itemPickupBorderThickness",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "smoothSwappingEnabled",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "smoothSwapHideStack",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "smoothSwapDuration",
+          "type": "double",
+          "default": "0.2"
+        },
+        {
+          "key": "dragAnimationEnabled",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "dragAnimationExtraScale",
+          "type": "double",
+          "default": "0.25"
+        },
+        {
+          "key": "dragAnimationDurationTicks",
+          "type": "int",
+          "default": "10"
+        },
+        {
+          "key": "hotbarKeybindColor",
+          "type": "sls",
+          "default": "false/255/255/255"
+        },
+        {
+          "key": "hotbarKeybindScale",
+          "type": "double",
+          "default": "0.5"
+        },
+        {
+          "key": "rarityBorderEnabled",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "rarityBorderHotbar",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "rarityBorderThickness",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "durabilityText",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "durabilityTextScale",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "durabilityTextHotbar",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "inventoryHudOrientation",
+          "type": "jgy.fi.er",
+          "default": "vertical"
+        },
+        {
+          "key": "inventoryHudBackground",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "inventoryHudBackgroundColor",
+          "type": "Color",
+          "default": "7/7/7/146"
+        },
+        {
+          "key": "inventoryHudBorder",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "inventoryHudBorderColor",
+          "type": "Color",
+          "default": "0/0/0/255"
+        },
+        {
+          "key": "inventoryHudBorderThickness",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "inventoryHudSlotBackground",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "inventoryHudSlotBackgroundColor",
+          "type": "Color",
+          "default": "7/7/7/146"
+        },
+        {
+          "key": "inventoryHudSlotBorder",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "inventoryHudSlotBorderColor",
+          "type": "Color",
+          "default": "0/0/0/255"
+        },
+        {
+          "key": "inventoryHudSlotBorderThickness",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "inventorySearch",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "searchHighlightColor",
+          "type": "sls",
+          "default": "false/125/255/255/255"
+        },
+        {
+          "key": "searchItemEntries",
+          "type": "int",
+          "default": "3"
+        },
+        {
+          "key": "autoSelectSearch",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "excludeAutoselectCreativeInventory",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "resetSearchBetweenScreens",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "inventoryOpenCloseAnimations",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "iventoryOpenCloseDuration",
+          "type": "double",
+          "default": "0.5"
+        },
+        {
+          "key": "openCloseEasing",
+          "type": "urc",
+          "default": "outQuint"
+        },
+        {
+          "key": "moveScreenInOut",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "moveScreenDirection",
+          "type": "jgy.fi.fi",
+          "default": "down"
+        },
+        {
+          "key": "scaleScreenInOut",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "DROP_PREVENTION",
+      "source": "net/digitalingot/feather/lds.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "keybind",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "entryCount",
+          "type": "int",
+          "default": "5"
+        },
+        {
+          "key": "slotHighlightColor",
+          "type": "Color",
+          "default": "255/255/255/100"
+        },
+        {
+          "key": "keybindToggleHeldItem",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "preventInventoryDrop",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "scrollResistance",
+          "type": "double",
+          "default": "2"
+        }
+      ]
+    },
+    {
+      "referenceId": "AUTO_PERSPECTIVE",
+      "source": "net/digitalingot/feather/xgf.java",
+      "lilacId": "auto_perspective",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "elytra",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "elytraPerspective",
+          "type": "xgf.vj.vj",
+          "default": "thirdpersonback"
+        },
+        {
+          "key": "vehicle",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "vehiclePerspective",
+          "type": "xgf.vj.vj",
+          "default": "thirdpersonback"
+        },
+        {
+          "key": "swimming",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "swimmingPerspective",
+          "type": "xgf.vj.vj",
+          "default": "thirdpersonback"
+        }
+      ]
+    },
+    {
+      "referenceId": "PERSPECTIVE",
+      "source": "net/digitalingot/feather/dwc.java",
+      "lilacId": "perspective",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "keyPerspective",
+          "type": "lsv",
+          "default": "75"
+        },
+        {
+          "key": "invertPitch",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "invertYaw",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "returnOnRelease",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "retainOrientation",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "startingViewMode",
+          "type": "dwc.fi",
+          "default": "third"
+        }
+      ]
+    },
+    {
+      "referenceId": "VOICE",
+      "source": "net/digitalingot/feather/lys.java",
+      "lilacId": null,
+      "status": "deferred_by_user",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "receiveMode",
+          "type": "lys.fi.vj",
+          "default": "everyone"
+        },
+        {
+          "key": "hud",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "keyProximityPTT",
+          "type": "lsv",
+          "default": "86"
+        },
+        {
+          "key": "keyPartyPTT",
+          "type": "lsv",
+          "default": "80"
+        },
+        {
+          "key": "voiceActivationType",
+          "type": "lys.fi.fi",
+          "default": "off"
+        },
+        {
+          "key": "voiceActivationThreshold",
+          "type": "double",
+          "default": "-30"
+        },
+        {
+          "key": "microphone",
+          "type": "String",
+          "default": "Default"
+        },
+        {
+          "key": "microphoneAmplification",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "speaker",
+          "type": "String",
+          "default": "Default"
+        },
+        {
+          "key": "speakerAmplification",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "maxVolume",
+          "type": "double",
+          "default": "80"
+        },
+        {
+          "key": "proximityFadeDistance",
+          "type": "double",
+          "default": "16"
+        },
+        {
+          "key": "proximityMaxDistance",
+          "type": "double",
+          "default": "32"
+        },
+        {
+          "key": "voiceTestingHoldToRecord",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "voiceTestingPlayback",
+          "type": "lsv",
+          "default": "0"
+        }
+      ]
+    },
+    {
+      "referenceId": "TIME_CHANGER",
+      "source": "net/digitalingot/feather/pxt.java",
+      "lilacId": "time_changer",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "percentage",
+          "type": "int",
+          "default": "100"
+        },
+        {
+          "key": "useRealWorldTime",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "NICK_HIDER",
+      "source": "net/digitalingot/feather/wwj.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "hideNick",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "hideOwnName",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "selfFakeNick",
+          "type": "String",
+          "default": "You"
+        },
+        {
+          "key": "hideOtherNames",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "hideSkin",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showRealSkin",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "hideOtherSkins",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "SCREENSHOT",
+      "source": "net/digitalingot/feather/qbo.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "afterScreenshot",
+          "type": "qbo.vj.vj",
+          "default": "none"
+        },
+        {
+          "key": "afterUpload",
+          "type": "qbo.vj.vj",
+          "default": "copyLink"
+        },
+        {
+          "key": "deathScreenshot",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "deathScreenshotDisablePreview",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "screenshotResolution",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "resolutionWidth",
+          "type": "int",
+          "default": "1920"
+        },
+        {
+          "key": "resolutionHeight",
+          "type": "int",
+          "default": "1080"
+        },
+        {
+          "key": "screenshotPreviewEnabled",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "scale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "previewDuration",
+          "type": "double",
+          "default": "2.0"
+        },
+        {
+          "key": "animationDuration",
+          "type": "double",
+          "default": "0.5"
+        },
+        {
+          "key": "alignLeft",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "alignTop",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "xOffset",
+          "type": "int",
+          "default": null
+        },
+        {
+          "key": "yOffset",
+          "type": "int",
+          "default": null
+        },
+        {
+          "key": "borderColor",
+          "type": "sls",
+          "default": null
+        },
+        {
+          "key": "openOption",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "copyOption",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "uploadOption",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "tweetOption",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "saveAsJPEG",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "screenshotChat",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "chatLineLimit",
+          "type": "int",
+          "default": "100"
+        }
+      ]
+    },
+    {
+      "referenceId": "WEATHER_CHANGER",
+      "source": "net/digitalingot/feather/ujn.java",
+      "lilacId": "weather_changer",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "weatherMode",
+          "type": "ujn.vj.vj",
+          "default": "default"
+        },
+        {
+          "key": "fallingColor",
+          "type": "Color",
+          "default": "255/255/255"
+        }
+      ]
+    },
+    {
+      "referenceId": "SPEED_METER",
+      "source": "net/digitalingot/feather/ecj.java",
+      "lilacId": "speed",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": []
+    },
+    {
+      "referenceId": "JUMP_RESET",
+      "source": "net/digitalingot/feather/voc.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "maxDiffTicksToDisplay",
+          "type": "int",
+          "default": "20"
+        },
+        {
+          "key": "displayTime",
+          "type": "double",
+          "default": "3"
+        }
+      ]
+    },
+    {
+      "referenceId": "STOPWATCH",
+      "source": "net/digitalingot/feather/hny.java",
+      "lilacId": "stopwatch",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "keyStartEnd",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "keyPause",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "keyReset",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "showMilli",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "BRIGHTNESS",
+      "source": "net/digitalingot/feather/sxd.java",
+      "lilacId": "brightness",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "keyNightVision",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "type",
+          "type": "sxd.vj.vj",
+          "default": "fullBright"
+        },
+        {
+          "key": "brightnessValue",
+          "type": "double",
+          "default": "100"
+        }
+      ]
+    },
+    {
+      "referenceId": "TITLE_TWEAKER",
+      "source": "net/digitalingot/feather/fty.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "titleSubtitleChat",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "actionbarChat",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "ANIMATIONS",
+      "source": "net/digitalingot/feather/smt.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "hurtAnimationMode",
+          "type": "smt.vj.vj",
+          "default": "default"
+        },
+        {
+          "key": "hurtMultiplier",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "disableHitDirection",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "customDamageColor",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "damageColor",
+          "type": "sls",
+          "default": "false/160/0/0/76"
+        },
+        {
+          "key": "damageVignette",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "startingHealth",
+          "type": "double",
+          "default": "5"
+        },
+        {
+          "key": "intensity",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "modifySwingDuration",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "swingDurationMultiplier",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "disableCameraPotionParticles",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "potionParticlesKeybind",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "armorHurtColor",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "armorHurtColorKeybind",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "flatItems",
+          "type": "smt.vj.fi",
+          "default": "normal"
+        },
+        {
+          "key": "disableHealthFlashing",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "NAMETAGS",
+      "source": "net/digitalingot/feather/vfr.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "alwaysNametag",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "nametagTamed",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "nametagMobs",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "keyToggleNametags",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "includePing",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "hurtNametag",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "hurtColor",
+          "type": "Color",
+          "default": "255/0/0"
+        },
+        {
+          "key": "hurtColorStrength",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "background",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "backgroundColor",
+          "type": "Color",
+          "default": "0/0/0/56"
+        },
+        {
+          "key": "roundedCorners",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "border",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "playersOnly",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "borderColor",
+          "type": "sls",
+          "default": "false/255/255/255/255"
+        },
+        {
+          "key": "textShadow",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "size",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "chatBubbles",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "maxChatBubbleChars",
+          "type": "int",
+          "default": "48"
+        },
+        {
+          "key": "maxChatBubbles",
+          "type": "int",
+          "default": "3"
+        },
+        {
+          "key": "bubbleFadeIn",
+          "type": "double",
+          "default": "0.2"
+        },
+        {
+          "key": "bubbleFadeOutDelay",
+          "type": "double",
+          "default": "6"
+        },
+        {
+          "key": "bubbleFadeOut",
+          "type": "double",
+          "default": "0.2"
+        },
+        {
+          "key": "obscuredBubbleOpacity",
+          "type": "double",
+          "default": "0.25"
+        },
+        {
+          "key": "bubblesTextColor",
+          "type": "Color",
+          "default": "255/255/255"
+        },
+        {
+          "key": "bubbleBackground",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "bubbleBackgroundColor",
+          "type": "Color",
+          "default": "0/0/0/125"
+        },
+        {
+          "key": "bubbleBorder",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "bubbleBorderColor",
+          "type": "Color",
+          "default": "255/255/255/125"
+        },
+        {
+          "key": "bubbleBorderThickness",
+          "type": "double",
+          "default": "1.0"
+        }
+      ]
+    },
+    {
+      "referenceId": "DEATH_INFO",
+      "source": "net/digitalingot/feather/mup.java",
+      "lilacId": "death_info",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "displayCoordsInChat",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "displayCoordsInDeathScreen",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "SOCIAL",
+      "source": "net/digitalingot/feather/gvw.java",
+      "lilacId": null,
+      "status": "deferred_by_user",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "keyToggleOverlay",
+          "type": "lsv",
+          "default": "16,9"
+        },
+        {
+          "key": "hideLocation",
+          "type": "volatile boolean",
+          "default": "false"
+        },
+        {
+          "key": "blockUnknownFriendRequests",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "blockNonFriendChats",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "restrictStatusBroadcast",
+          "type": "volatile boolean",
+          "default": "false"
+        },
+        {
+          "key": "onlineNotifications",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "locationNotifications",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "messageNotifications",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "messageSound",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "messageSoundVolume",
+          "type": "int",
+          "default": "50"
+        },
+        {
+          "key": "DAWN_launcherNotifications",
+          "type": "volatile boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "COSMETIC_OPTIONS",
+      "source": "net/digitalingot/feather/lrp.java",
+      "lilacId": null,
+      "status": "deferred_by_user",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "disableBackendNotification",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "realisticCloak",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "elytraCloak",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "gravity",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "onlySelf",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showWings",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showBack",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showHats",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showFace",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showArm",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showPets",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showBoots",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showAuras",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showShields",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showArmorTrim",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "firstPerson",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "GRAPHICS_OPTIONS",
+      "source": "net/digitalingot/feather/qqy.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "disableAdvancements",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "disableDirtBackground",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "disablePanoramaIngame",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "minViewBobbing",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "fireHeight",
+          "type": "double",
+          "default": "0.3"
+        },
+        {
+          "key": "disableStitchedItemTextures",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "fadeInTime",
+          "type": "double",
+          "default": "0.2"
+        },
+        {
+          "key": "fadeOutTime",
+          "type": "double",
+          "default": "0"
+        },
+        {
+          "key": "interpolationMethod",
+          "type": "qqy.vj.fi",
+          "default": "linear"
+        },
+        {
+          "key": "blurWidgetStrength1",
+          "type": "int",
+          "default": "3"
+        },
+        {
+          "key": "blurWidgets3",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "blurFeatherMenus",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "onlyFeatherColor",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "cornerColoringMethod",
+          "type": "qqy.vj.vj",
+          "default": "none"
+        },
+        {
+          "key": "topLeftColor",
+          "type": "sls",
+          "default": "false/0/0/0/54"
+        },
+        {
+          "key": "topRightColor",
+          "type": "sls",
+          "default": "false/0/0/0/54"
+        },
+        {
+          "key": "bottomRightColor",
+          "type": "sls",
+          "default": "false/0/0/0/54"
+        },
+        {
+          "key": "bottomLeftColor",
+          "type": "sls",
+          "default": "false/0/0/0/54"
+        },
+        {
+          "key": "topColor",
+          "type": "sls",
+          "default": "false/0/0/0/54"
+        },
+        {
+          "key": "bottomColor",
+          "type": "sls",
+          "default": "false/0/0/0/54"
+        },
+        {
+          "key": "fullColor",
+          "type": "sls",
+          "default": "false/0/0/0/54"
+        },
+        {
+          "key": "featherLoadingScreen",
+          "type": "qqy.vj.er",
+          "default": "custom"
+        },
+        {
+          "key": "backgroundColor",
+          "type": "sls",
+          "default": "false/13/13/13"
+        },
+        {
+          "key": "barColor",
+          "type": "sls",
+          "default": "false/255/255/255"
+        },
+        {
+          "key": "mojangColor",
+          "type": "sls",
+          "default": "false/255/255/255"
+        },
+        {
+          "key": "fade",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "fadeInDuration",
+          "type": "double",
+          "default": "0.5"
+        },
+        {
+          "key": "fadeOutDuration",
+          "type": "double",
+          "default": "1.0"
+        }
+      ]
+    },
+    {
+      "referenceId": "PLAYTIME",
+      "source": "net/digitalingot/feather/mvx.java",
+      "lilacId": "playtime",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "timeType",
+          "type": "mvx.er",
+          "default": "sincelaunch"
+        },
+        {
+          "key": "showTimeSuffix",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showHours",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showSeconds",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "UI_SCALING",
+      "source": "net/digitalingot/feather/bra.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "useFeatherScaling",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "featherScaling",
+          "type": "double",
+          "default": "0.0"
+        },
+        {
+          "key": "overrideContainerScale",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "containerScale",
+          "type": "double",
+          "default": "0.0"
+        }
+      ]
+    },
+    {
+      "referenceId": "PERFORMANCE_OPTIONS",
+      "source": "net/digitalingot/feather/qno.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "bufferImprovements",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "lightTextureImprovements",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "uniformUploadDedup",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "programDataDedup",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "renderScale",
+          "type": "int",
+          "default": "100"
+        }
+      ]
+    },
+    {
+      "referenceId": "DARK_MODE",
+      "source": "net/digitalingot/feather/oot.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "darkModeEnabled",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "darkModeKeybind",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "darkModeShade",
+          "type": "Color",
+          "default": "60/60/60"
+        },
+        {
+          "key": "darkModeAccent",
+          "type": "Color",
+          "default": "125/125/125"
+        },
+        {
+          "key": "darkModeHotbar",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "UHC_OVERLAY",
+      "source": "net/digitalingot/feather/mbe.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "goldenAppleScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "godAppleScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "goldOreScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "goldIngotScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "goldenNuggetScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "skullScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "armorScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "xpBottleScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "enderpearlScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "cobwebScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "totemScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "maceScale",
+          "type": "double",
+          "default": "1"
+        }
+      ]
+    },
+    {
+      "referenceId": "ITEM_PHYSIC",
+      "source": "net/digitalingot/feather/feh.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "rotateSpeed",
+          "type": "int",
+          "default": "10"
+        }
+      ]
+    },
+    {
+      "referenceId": "TOOLTIPS",
+      "source": "net/digitalingot/feather/bhc.java",
+      "lilacId": "tooltips",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "fixTooltips",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "scrollableTooltips",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "equipmentTooltipsEnabled",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "equipmentTooltipsSeparate",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "equipmentTooltipsScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "tooltipItemStackIcon1",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showRarity",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "tooltipAnimationEasing",
+          "type": "urc",
+          "default": "outElastic"
+        },
+        {
+          "key": "tooltipAnimationDuration",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "tooltipArmorStandDisplay2",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "tooltipArmorStandAnimationDuration",
+          "type": "double",
+          "default": "2"
+        },
+        {
+          "key": "tooltipModifcations",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "tooltipDurability",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "tooltipEnchantmentModifications",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "enchantColorMode",
+          "type": "bhc.vj",
+          "default": "simple"
+        },
+        {
+          "key": "enchantmentLowColor",
+          "type": "oiy",
+          "default": "green"
+        },
+        {
+          "key": "enchantmentHighColor",
+          "type": "oiy",
+          "default": "gold"
+        },
+        {
+          "key": "enchantmentColor1",
+          "type": "oiy",
+          "default": "green"
+        },
+        {
+          "key": "enchantmentColor2",
+          "type": "oiy",
+          "default": "green"
+        },
+        {
+          "key": "enchantmentColor3",
+          "type": "oiy",
+          "default": "green"
+        },
+        {
+          "key": "enchantmentColor4",
+          "type": "oiy",
+          "default": "green"
+        },
+        {
+          "key": "enchantmentColor5",
+          "type": "oiy",
+          "default": "gold"
+        },
+        {
+          "key": "tooltipDye",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "tooltipTrims",
+          "type": "boolean",
+          "default": "true"
+        }
+      ],
+      "implementationNotes": "Initial Lilac implementation; full reference parity has not been reviewed for this batch."
+    },
+    {
+      "referenceId": "DAMAGE_INDICATOR",
+      "source": "net/digitalingot/feather/vpa.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "indicatorRange",
+          "type": "int",
+          "default": "12"
+        }
+      ]
+    },
+    {
+      "referenceId": "PLAYER_MODEL",
+      "source": "net/digitalingot/feather/ugk.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": []
+    },
+    {
+      "referenceId": "MOB_OVERLAY",
+      "source": "net/digitalingot/feather/kug.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "mode",
+          "type": "kug.vj.vj",
+          "default": "full"
+        },
+        {
+          "key": "fillColor",
+          "type": "sls",
+          "default": "false/255/255/255/125"
+        },
+        {
+          "key": "outlineColor",
+          "type": "sls",
+          "default": "false/255/255/255"
+        },
+        {
+          "key": "showAlways",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "SYSTEM_RESOURCES",
+      "source": "net/digitalingot/feather/jzd.java",
+      "lilacId": "system_resources",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "orientation",
+          "type": "jzd.lh.fi",
+          "default": "vertical"
+        },
+        {
+          "key": "alignment",
+          "type": "jzd.lh.vj",
+          "default": "left"
+        },
+        {
+          "key": "keysColor",
+          "type": "sls",
+          "default": "false/85/255/255"
+        },
+        {
+          "key": "valuesColor",
+          "type": "sls",
+          "default": "false/255/255/255"
+        },
+        {
+          "key": "textShadow",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showCPU",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showGPU",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showRAM",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "updateTime",
+          "type": "int",
+          "default": "5"
+        },
+        {
+          "key": "ramPercent",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showCPUKey",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showGPUKey",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showRAMKey",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "HITBOX",
+      "source": "net/digitalingot/feather/phz.java",
+      "lilacId": "hitbox",
+      "status": "partial",
+      "detailReviewed": true,
+      "settings": [
+        {
+          "key": "showEyeLevel",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "eyeLevelColor",
+          "type": "Color",
+          "default": "255/0/0"
+        },
+        {
+          "key": "toggleHitboxesKey",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "playerHitboxes",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "playerHitboxColor",
+          "type": "sls",
+          "default": null
+        },
+        {
+          "key": "monsterHitboxes",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "monsterHitboxColor",
+          "type": "sls",
+          "default": null
+        },
+        {
+          "key": "animalHitboxes",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "animalHitboxColor",
+          "type": "sls",
+          "default": null
+        },
+        {
+          "key": "projectileHitboxes",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "projectileHitboxColor",
+          "type": "sls",
+          "default": null
+        },
+        {
+          "key": "itemDropHitboxes",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "itemDropHitboxColor",
+          "type": "sls",
+          "default": null
+        },
+        {
+          "key": "otherHitboxes",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "mainColor",
+          "type": "sls",
+          "default": ""
+        }
+      ]
+    },
+    {
+      "referenceId": "CUSTOM_F3",
+      "source": "net/digitalingot/feather/hft.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "showMinecraftVersion",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showFPS",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showServer",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showSection",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showEntityCount",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showChunkSource",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showDimension",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showPos",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showBlockPos",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showChunkPos",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showFacing",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showClientLight",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showChunkInfo",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showBiome",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showDifficulty",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showSpawnState",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showShader",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showSounds",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showMemoryUsage",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showAllocation",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showCPU",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showDisplay",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showRenderer",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showGL",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showBlockHitResult",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showEntityHitResult",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "colorMinecraftVersion",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorFPS",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorServer",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorSection",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorEntityCount",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorChunkSource",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorDimension",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorPos",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorBlockPos",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorChunkPos",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorFacing",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorClientLight",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorChunkInfo",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorBiome",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorDifficulty",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorSpawnState",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorShader",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorSounds",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorMemoryUsage",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorAllocation",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorCPU",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorDisplay",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorRenderer",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorGL",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorBlockHitResult",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "colorEntityHitResult",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "animate",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "animateAlpha",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "animatePos",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "animationDuration",
+          "type": "double",
+          "default": "0.35"
+        },
+        {
+          "key": "alternateF3Keybind",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "alternatePieKeybind",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "alternateGraphKeybind",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "showPieByDefault",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "showHelpTips",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "REWIND",
+      "source": "net/digitalingot/feather/gvt.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "bufferSeconds",
+          "type": "int",
+          "default": "120"
+        },
+        {
+          "key": "saveKey",
+          "type": "lsv",
+          "default": "118"
+        },
+        {
+          "key": "recordKey",
+          "type": "lsv",
+          "default": "0"
+        }
+      ]
+    },
+    {
+      "referenceId": "EMOTES",
+      "source": "net/digitalingot/feather/mcq.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "wheelPage",
+          "type": "int",
+          "default": "0"
+        },
+        {
+          "key": "keybind",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "keybindDefaultMigrated",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "CUSTOM_ADVANCEMENTS_SCREEN",
+      "source": "net/digitalingot/feather/lur.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "marginX",
+          "type": "int",
+          "default": "30"
+        },
+        {
+          "key": "marginY",
+          "type": "int",
+          "default": "30"
+        },
+        {
+          "key": "hasColor",
+          "type": "Color",
+          "default": "0/255/0"
+        },
+        {
+          "key": "doesntHaveColor",
+          "type": "Color",
+          "default": "255/0/0"
+        },
+        {
+          "key": "infoWidth",
+          "type": "int",
+          "default": "100"
+        }
+      ]
+    },
+    {
+      "referenceId": "LIGHT_LEVEL_OVERLAY",
+      "source": "net/digitalingot/feather/idx.java",
+      "lilacId": "light_level",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "keybind",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "holdingScreen",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "activateHoldingLightSource",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "holdingLightSourceOffhandOnly",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "activateHoldingPickaxe",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "type",
+          "type": "icd",
+          "default": "number"
+        },
+        {
+          "key": "maxDistanceChunks",
+          "type": "int",
+          "default": "2"
+        },
+        {
+          "key": "pollRateTicks",
+          "type": "int",
+          "default": "2"
+        },
+        {
+          "key": "lightType",
+          "type": "idx.er.fi",
+          "default": "both"
+        },
+        {
+          "key": "countSkyDarken",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "colorType",
+          "type": "idx.er.vj",
+          "default": "safe_unsafe_gradient"
+        },
+        {
+          "key": "dangerLightLevel",
+          "type": "int",
+          "default": "7"
+        },
+        {
+          "key": "dangerColor",
+          "type": "Color",
+          "default": "255/0/0"
+        },
+        {
+          "key": "dangerAtNightLevel",
+          "type": "int",
+          "default": "7"
+        },
+        {
+          "key": "dangerAtNightColor",
+          "type": "Color",
+          "default": "255/125/0"
+        },
+        {
+          "key": "spawnerUnsafeLevel",
+          "type": "int",
+          "default": "12"
+        },
+        {
+          "key": "spawnerUnsafeColor",
+          "type": "Color",
+          "default": "55/0/255"
+        },
+        {
+          "key": "safestLightLevel",
+          "type": "int",
+          "default": "15"
+        },
+        {
+          "key": "safeColor",
+          "type": "Color",
+          "default": "0/255/0"
+        }
+      ]
+    },
+    {
+      "referenceId": "VIEWMODEL",
+      "source": "net/digitalingot/feather/ixe.java",
+      "lilacId": "shield_status",
+      "status": "partial",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "shieldHeight",
+          "type": "double",
+          "default": "0.0"
+        },
+        {
+          "key": "scale",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "scaleX",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "scaleY",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "scaleZ",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "position",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "positionX",
+          "type": "double",
+          "default": "0.0"
+        },
+        {
+          "key": "positionY",
+          "type": "double",
+          "default": "0.0"
+        },
+        {
+          "key": "positionZ",
+          "type": "double",
+          "default": "0.0"
+        },
+        {
+          "key": "rotation",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "rotationX",
+          "type": "double",
+          "default": "0.0"
+        },
+        {
+          "key": "rotationY",
+          "type": "double",
+          "default": "0.0"
+        },
+        {
+          "key": "rotationZ",
+          "type": "double",
+          "default": "0.0"
+        }
+      ]
+    },
+    {
+      "referenceId": "LOOT_BEAMS",
+      "source": "net/digitalingot/feather/puu.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "showMode",
+          "type": "puu.vj.fi",
+          "default": "all"
+        },
+        {
+          "key": "beamType",
+          "type": "puu.vj.vj",
+          "default": "default"
+        },
+        {
+          "key": "nametagsCrouch",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "nameColor",
+          "type": "boolean",
+          "default": null
+        },
+        {
+          "key": "rarityColor",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "beamRadius",
+          "type": "double",
+          "default": "0.25"
+        },
+        {
+          "key": "beamHeight",
+          "type": "double",
+          "default": "1.5"
+        },
+        {
+          "key": "beamYOffset",
+          "type": "double",
+          "default": "0"
+        },
+        {
+          "key": "beamAlpha",
+          "type": "double",
+          "default": "0.5"
+        },
+        {
+          "key": "renderDistance",
+          "type": "int",
+          "default": "24"
+        },
+        {
+          "key": "beamFade",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "fadeDistance",
+          "type": "double",
+          "default": "2"
+        }
+      ]
+    },
+    {
+      "referenceId": "TOTEM",
+      "source": "net/digitalingot/feather/ygq.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "counterEnabled",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "resetKeybind",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "counterScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "minAge",
+          "type": "double",
+          "default": "3"
+        },
+        {
+          "key": "maxAge",
+          "type": "double",
+          "default": "0.6"
+        },
+        {
+          "key": "scale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "customColor",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "color1",
+          "type": "Color",
+          "default": "153/153/0/255"
+        },
+        {
+          "key": "color2",
+          "type": "Color",
+          "default": "25/102/0/255"
+        },
+        {
+          "key": "showOwn",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "totemScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "showPopAnimation",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "popScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "popXOffset",
+          "type": "double",
+          "default": "0"
+        },
+        {
+          "key": "popYOffset",
+          "type": "double",
+          "default": "0"
+        }
+      ]
+    },
+    {
+      "referenceId": "HIT_INDICATOR",
+      "source": "net/digitalingot/feather/ixi.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "hitIndicatorColor",
+          "type": "Color",
+          "default": "255/0/0/127"
+        },
+        {
+          "key": "hitSize",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "hitCursorOffset",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "hitMinSizeModifier",
+          "type": "double",
+          "default": "0.2"
+        },
+        {
+          "key": "hitDurationTick",
+          "type": "int",
+          "default": "60"
+        },
+        {
+          "key": "hitDurationScale",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "hitDistFactor",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "maxHitDist",
+          "type": "double",
+          "default": "32"
+        },
+        {
+          "key": "hitDistScale",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "hitDistMoveCursor",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "damageAlphaFactor",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "maxOpacityDamage",
+          "type": "double",
+          "default": "6"
+        },
+        {
+          "key": "markerEnabled",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "markerSize",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "markerDuration",
+          "type": "double",
+          "default": "10"
+        },
+        {
+          "key": "critColor",
+          "type": "Color",
+          "default": "255/255/255/255"
+        },
+        {
+          "key": "killColor",
+          "type": "Color",
+          "default": "255/0/0/255"
+        }
+      ]
+    },
+    {
+      "referenceId": "HEARTS",
+      "source": "net/digitalingot/feather/buz.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "sameBarAbsorption",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "overrideDefaultColor",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "overrideColor",
+          "type": "sls",
+          "default": "false/255/19/19"
+        },
+        {
+          "key": "shinePixel",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "exposeStatusEffectColor",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "layer1",
+          "type": "sls",
+          "default": "false/255/136/17"
+        },
+        {
+          "key": "layer2",
+          "type": "sls",
+          "default": "false/255/255/17"
+        },
+        {
+          "key": "layer3",
+          "type": "sls",
+          "default": "false/136/255/17"
+        },
+        {
+          "key": "layer4",
+          "type": "sls",
+          "default": "false/17/255/136"
+        },
+        {
+          "key": "layer5",
+          "type": "sls",
+          "default": "false/17/255/255"
+        },
+        {
+          "key": "layer6",
+          "type": "sls",
+          "default": "false/37/136/255"
+        },
+        {
+          "key": "layer7",
+          "type": "sls",
+          "default": "false/17/17/255"
+        },
+        {
+          "key": "layer8",
+          "type": "sls",
+          "default": "false/136/17/255"
+        },
+        {
+          "key": "layer9",
+          "type": "sls",
+          "default": "false/255/17/255"
+        },
+        {
+          "key": "layer10",
+          "type": "sls",
+          "default": "false/255/42/136"
+        },
+        {
+          "key": "layer11",
+          "type": "sls",
+          "default": "false/211/38/3"
+        },
+        {
+          "key": "layer12",
+          "type": "sls",
+          "default": "true/255/19/19"
+        }
+      ]
+    },
+    {
+      "referenceId": "SOUND_FILTERS",
+      "source": "net/digitalingot/feather/kyc.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "denseBlockHardness",
+          "type": "double",
+          "default": "1.25"
+        },
+        {
+          "key": "denseBlockBlastResis",
+          "type": "double",
+          "default": "4.2"
+        },
+        {
+          "key": "softBlockHardness",
+          "type": "double",
+          "default": "0.4"
+        },
+        {
+          "key": "softBlockBlastResis",
+          "type": "double",
+          "default": "0.4"
+        },
+        {
+          "key": "reverbFilterEnabled",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "reverbFilterMaxBlocks",
+          "type": "int",
+          "default": "1024"
+        },
+        {
+          "key": "reverbFilterCheckSky",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "reverbFilterBaseReverb",
+          "type": "double",
+          "default": "0"
+        },
+        {
+          "key": "reverbFilterReverbPercent",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "reverbFilterMinDecayTime",
+          "type": "double",
+          "default": "0.1"
+        },
+        {
+          "key": "reverbFilterReflectionsGainBase",
+          "type": "double",
+          "default": "0.05"
+        },
+        {
+          "key": "reverbFilterReflectionsGainMultiplier",
+          "type": "double",
+          "default": "0.05"
+        },
+        {
+          "key": "reverbFilterReflectionsDelayMultiplier",
+          "type": "double",
+          "default": "0.025"
+        },
+        {
+          "key": "reverbFilterLateReverbGainBase",
+          "type": "double",
+          "default": "1.26"
+        },
+        {
+          "key": "reverbFilterLateReverbGainMultiplier",
+          "type": "double",
+          "default": "0.1"
+        },
+        {
+          "key": "reverbFilterLateReverbDelayMultiplier",
+          "type": "double",
+          "default": "0.01"
+        },
+        {
+          "key": "reverbFilterDensity",
+          "type": "double",
+          "default": "0.2"
+        },
+        {
+          "key": "reverbFilterDiffusion",
+          "type": "double",
+          "default": "0.6"
+        },
+        {
+          "key": "reverbFilterGain",
+          "type": "double",
+          "default": "0.15"
+        },
+        {
+          "key": "reverbFilterGainHF",
+          "type": "double",
+          "default": "0.8"
+        },
+        {
+          "key": "reverbFilterDecayHFRatio",
+          "type": "double",
+          "default": "0.7"
+        },
+        {
+          "key": "reverbFilterAirAbsorptionGainHF",
+          "type": "double",
+          "default": "0.99"
+        },
+        {
+          "key": "obstructionFilterEnabled",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "obstructionFilterObstructionStep",
+          "type": "double",
+          "default": "0.1"
+        },
+        {
+          "key": "obstructionFilterObstructionMax",
+          "type": "double",
+          "default": "0.98"
+        },
+        {
+          "key": "liquidFilter",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "waterGain",
+          "type": "double",
+          "default": "0.8"
+        },
+        {
+          "key": "waterGainHF",
+          "type": "double",
+          "default": "0.3"
+        },
+        {
+          "key": "lavaGain",
+          "type": "double",
+          "default": "0.5"
+        },
+        {
+          "key": "lavaGainHF",
+          "type": "double",
+          "default": "0.1"
+        }
+      ]
+    },
+    {
+      "referenceId": "BACKUPS",
+      "source": "net/digitalingot/feather/txi.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "keySaveBackup",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "saveBackupOnLeave",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "scheduledBackups",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "scheduleDelayType",
+          "type": "txi.vj.vj",
+          "default": "days"
+        },
+        {
+          "key": "scheduleDelayAmount",
+          "type": "int",
+          "default": "1"
+        },
+        {
+          "key": "cullBackups1",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "minBackupsBeforeCull",
+          "type": "int",
+          "default": "3"
+        },
+        {
+          "key": "cullDelayType",
+          "type": "txi.vj.vj",
+          "default": "days"
+        },
+        {
+          "key": "cullDelayAmount",
+          "type": "int",
+          "default": "3"
+        }
+      ]
+    },
+    {
+      "referenceId": "AUTOHIDE_HUD",
+      "source": "net/digitalingot/feather/abu.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "hideDelay",
+          "type": "int",
+          "default": "40"
+        },
+        {
+          "key": "hideAnim",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "hideAnimDuration",
+          "type": "int",
+          "default": "10"
+        },
+        {
+          "key": "hideSeparately",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "hideHealthArmor",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "hideFoodAir",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "hideHotbarExp",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "CAMERA",
+      "source": "net/digitalingot/feather/oql.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "normalDetach",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "saveDetach",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "loadDetach",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "xOffset",
+          "type": "double",
+          "default": "0"
+        },
+        {
+          "key": "yOffset",
+          "type": "double",
+          "default": "0"
+        },
+        {
+          "key": "xRot",
+          "type": "double",
+          "default": "0"
+        },
+        {
+          "key": "yRot",
+          "type": "double",
+          "default": "0"
+        },
+        {
+          "key": "distance",
+          "type": "double",
+          "default": "4"
+        },
+        {
+          "key": "scrollDistanceKey",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "distanceIncrement",
+          "type": "double",
+          "default": "0.5"
+        },
+        {
+          "key": "distanceUp",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "distanceDown",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "cameraSmoothZoom",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "smoothZoomEasing",
+          "type": "urc",
+          "default": "outQuint"
+        }
+      ]
+    },
+    {
+      "referenceId": "TIER_TAGGER",
+      "source": "net/digitalingot/feather/dcy.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "tierSource",
+          "type": "dcy.lw.fi",
+          "default": "mctiers.com"
+        },
+        {
+          "key": "showHighestTier",
+          "type": "dcy.fi",
+          "default": "notFound"
+        },
+        {
+          "key": "gameMode",
+          "type": "dcy.vj",
+          "default": "vanilla"
+        },
+        {
+          "key": "subtierGameMode",
+          "type": "dcy.nm",
+          "default": "minecart"
+        },
+        {
+          "key": "cycleGamemode",
+          "type": "lsv",
+          "default": "0"
+        },
+        {
+          "key": "showType",
+          "type": "dcy.lw.vj",
+          "default": "iconWithText"
+        },
+        {
+          "key": "renderInNametag",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showInTablist",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "tierScale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "colorHT1",
+          "type": "Color",
+          "default": "255/0/0"
+        },
+        {
+          "key": "colorLT1",
+          "type": "Color",
+          "default": "255/182/193"
+        },
+        {
+          "key": "colorHT2",
+          "type": "Color",
+          "default": "255/165/0"
+        },
+        {
+          "key": "colorLT2",
+          "type": "Color",
+          "default": "255/228/181"
+        },
+        {
+          "key": "colorHT3",
+          "type": "Color",
+          "default": "218/165/32"
+        },
+        {
+          "key": "colorLT3",
+          "type": "Color",
+          "default": "238/232/170"
+        },
+        {
+          "key": "colorHT4",
+          "type": "Color",
+          "default": "0/100/0"
+        },
+        {
+          "key": "colorLT4",
+          "type": "Color",
+          "default": "144/238/144"
+        },
+        {
+          "key": "colorHT5",
+          "type": "Color",
+          "default": "128/128/128"
+        },
+        {
+          "key": "colorLT5",
+          "type": "Color",
+          "default": "211/211/211"
+        }
+      ]
+    },
+    {
+      "referenceId": "SHULKER_TOOLTIPS",
+      "source": "net/digitalingot/feather/mxe.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "containerTooltipMode",
+          "type": "mxe.vj.vj",
+          "default": "normal"
+        },
+        {
+          "key": "containerTooltipType",
+          "type": "rfn",
+          "default": "feather"
+        },
+        {
+          "key": "containerTooltipsHoldKey",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "containerTooltipKey",
+          "type": "lsv",
+          "default": "16"
+        },
+        {
+          "key": "containerScale",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "containerHudBackground",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "containerHudBackgroundColor",
+          "type": "Color",
+          "default": "7/7/7/146"
+        },
+        {
+          "key": "containerHudBorder",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "containerHudBorderColor",
+          "type": "Color",
+          "default": "0/0/0/255"
+        },
+        {
+          "key": "containerHudBorderThickness",
+          "type": "double",
+          "default": "1.0"
+        },
+        {
+          "key": "shulkerColoredContainer",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "containerHudSlotBackground",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "contaienrHudSlotBackgroundColor",
+          "type": "Color",
+          "default": "7/7/7/146"
+        },
+        {
+          "key": "containerHudSlotBorder",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "containerHudSlotBorderColor",
+          "type": "Color",
+          "default": "0/0/0/255"
+        },
+        {
+          "key": "containerHudSlotBorderThickness",
+          "type": "double",
+          "default": "1.0"
+        }
+      ]
+    },
+    {
+      "referenceId": "TOAST_CONTROL",
+      "source": "net/digitalingot/feather/zzo.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "toastsEnabled",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "advancementToastsEnabled",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "recipeToastsEnabled",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "systemToastsEnabled",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "tutorialToastsEnabled",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "playAnimation",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "playSound",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "animationDuration",
+          "type": "double",
+          "default": "3"
+        },
+        {
+          "key": "cycleSpeed",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "maxEntries",
+          "type": "int",
+          "default": "5"
+        },
+        {
+          "key": "fromTop",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "anchorLeft",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "renderBackground",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "scale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "xOffset",
+          "type": "int",
+          "default": "0"
+        },
+        {
+          "key": "yOffset",
+          "type": "int",
+          "default": "0"
+        }
+      ]
+    },
+    {
+      "referenceId": "ATTACK_INDICATOR",
+      "source": "net/digitalingot/feather/cdd.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "weaponPriority",
+          "type": "cdd.vj.fi",
+          "default": "high"
+        },
+        {
+          "key": "blockBreaking",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "rangedWeaponDraw",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "eatingAndDrinking",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "itemCooldowns",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "indicatorShape",
+          "type": "cdd.vj.vj",
+          "default": "default"
+        },
+        {
+          "key": "ringThickness",
+          "type": "int",
+          "default": "1"
+        },
+        {
+          "key": "colorOverride",
+          "type": "sls",
+          "default": "false/255/255/255/255"
+        },
+        {
+          "key": "scale",
+          "type": "double",
+          "default": "1"
+        },
+        {
+          "key": "yOffset",
+          "type": "int",
+          "default": "0"
+        },
+        {
+          "key": "xOffset",
+          "type": "int",
+          "default": "0"
+        },
+        {
+          "key": "disableNegativeColor",
+          "type": "boolean",
+          "default": "false"
+        }
+      ]
+    },
+    {
+      "referenceId": "SUBTITLES",
+      "source": "net/digitalingot/feather/nbw.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "subtitleColorsEnabled",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "musicColor",
+          "type": "nbw.fi",
+          "default": "darkPurple"
+        },
+        {
+          "key": "recordsColor",
+          "type": "nbw.fi",
+          "default": "darkRed"
+        },
+        {
+          "key": "weatherColor",
+          "type": "nbw.fi",
+          "default": "aqua"
+        },
+        {
+          "key": "blocksColor",
+          "type": "nbw.fi",
+          "default": "green"
+        },
+        {
+          "key": "hostileColor",
+          "type": "nbw.fi",
+          "default": "red"
+        },
+        {
+          "key": "neutralColor",
+          "type": "nbw.fi",
+          "default": "yellow"
+        },
+        {
+          "key": "playersColor",
+          "type": "nbw.fi",
+          "default": "gold"
+        },
+        {
+          "key": "ambientColor",
+          "type": "nbw.fi",
+          "default": "gray"
+        },
+        {
+          "key": "voiceColor",
+          "type": "nbw.fi",
+          "default": "lightPurple"
+        }
+      ]
+    },
+    {
+      "referenceId": "HORSES",
+      "source": "net/digitalingot/feather/fwo.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "showHorseStats",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "showStatMax",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "key": "shiftClickViewStats",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "colorHorseStats",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "goodStatColor",
+          "type": "oiy",
+          "default": "green"
+        },
+        {
+          "key": "neutralStatColor",
+          "type": "oiy",
+          "default": "black"
+        },
+        {
+          "key": "altNeutralStatColor",
+          "type": "oiy",
+          "default": "white"
+        },
+        {
+          "key": "badStatColor",
+          "type": "oiy",
+          "default": "red"
+        },
+        {
+          "key": "badSpeed",
+          "type": "double",
+          "default": "7.0"
+        },
+        {
+          "key": "badHealth",
+          "type": "int",
+          "default": "20"
+        },
+        {
+          "key": "badJump",
+          "type": "double",
+          "default": "2.5"
+        },
+        {
+          "key": "badCarry",
+          "type": "int",
+          "default": "6"
+        },
+        {
+          "key": "goodSpeed",
+          "type": "double",
+          "default": "11.0"
+        },
+        {
+          "key": "goodHealth",
+          "type": "int",
+          "default": "25"
+        },
+        {
+          "key": "goodJump",
+          "type": "double",
+          "default": "4"
+        },
+        {
+          "key": "goodCarry",
+          "type": "int",
+          "default": "9"
+        },
+        {
+          "key": "showPlayerHUD",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "hideJumpBar",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    },
+    {
+      "referenceId": "ELYTRAS",
+      "source": "net/digitalingot/feather/oil.java",
+      "lilacId": null,
+      "status": "not_started",
+      "detailReviewed": false,
+      "settings": [
+        {
+          "key": "estimateTimeTooltip",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "key": "elytraPhysics",
+          "type": "boolean",
+          "default": "true"
+        }
+      ]
+    }
+  ]
+}
